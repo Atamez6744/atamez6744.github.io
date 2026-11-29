@@ -66,6 +66,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://alejandratamez.com/blog/rediscovering-what-it-means-to-be-human.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://alejandratamez.com/blog/seven-books-ai-strategy.html</loc>
     <lastmod>2026-11-24</lastmod>
     <priority>0.7</priority>
@@ -153,6 +158,11 @@
   <url>
     <loc>https://alejandratamez.com/es/blog/</loc>
     <lastmod>2026-11-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://alejandratamez.com/es/blog/rediscovering-what-it-means-to-be-human.html</loc>
+    <lastmod>2026-11-29</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
