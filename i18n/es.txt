@@ -2684,3 +2684,58 @@ es: ¿Estamos viviendo un renacimiento en el que redescubrimos lo que significa 
 
 en: I'm inclined to believe it's the former. But perhaps the more interesting question is what we'll do with the realization.
 es: Me inclino a creer que es lo primero. Pero quizás la pregunta más interesante es qué vamos a hacer con esa revelación.
+
+# ---------------------------------------------------------------- Post: When Did Silicon Valley Enroll in Latin 101?
+en: Storytelling
+es: Narrativa
+
+en: When Did Silicon Valley Enroll in Latin 101?
+es: ¿En qué momento se inscribió Silicon Valley en Latín 101?
+
+en: When Did Silicon Valley Enroll in Latin 101? | Ale Tamez
+es: ¿En qué momento se inscribió Silicon Valley en Latín 101? | Ale Tamez
+
+en: Roman haircuts, Latin mottos, and AI models named after the sun and moon. Why tech keeps borrowing empire language, and whose story we build into the future.
+es: Cortes de pelo romanos, lemas en latín y modelos de IA con nombre de sol y luna. Por qué la tecnología sigue tomando prestado el lenguaje del imperio, y qué historia estamos construyendo en el futuro.
+
+en: Roman haircuts, Latin mottos, and AI models named after the sun. When the future of intelligence gets named after emperors, whose story are we building into it?
+es: Cortes de pelo romanos, lemas en latín y modelos de IA con nombre de sol. Cuando el futuro de la inteligencia lleva nombres de emperadores, ¿la historia de quién estamos construyendo en él?
+
+en: Satirical illustration titled The Techno-Olympus: Musk, Bezos, Altman and Zuckerberg as laurel-crowned Roman emperors on golden thrones in the clouds, holding rockets, an AI orb and a VR headset, with scrolls labeled AGI Master Plan and Our Divine Agenda
+es: Ilustración satírica titulada The Techno-Olympus: Musk, Bezos, Altman y Zuckerberg como emperadores romanos coronados de laureles en tronos dorados entre las nubes, con cohetes, una esfera de IA y unos lentes de realidad virtual, y pergaminos que dicen AGI Master Plan y Our Divine Agenda
+
+en: December 3, 2026 &middot; 2 min read
+es: 3 de diciembre de 2026 &middot; 2 min de lectura
+
+en: So when exactly did Silicon Valley enroll in Latin 101?
+es: ¿En qué momento exactamente se inscribió Silicon Valley en Latín 101?
+
+en: Zuckerberg named his daughter August and got a haircut straight off a Roman coin. Bezos put <em>Gradatim Ferociter</em> on Blue Origin and just launched Ergo. Tesla built Optimus. Nvidia comes from <em>invidia</em>, Latin for envy. And OpenAI went full cosmos: Sol, Luna, Terra, Astra.
+es: Zuckerberg le puso August a su hija y se hizo un corte de pelo sacado directo de una moneda romana. Bezos le puso <em>Gradatim Ferociter</em> a Blue Origin y acaba de lanzar Ergo. Tesla construyó a Optimus. Nvidia viene de <em>invidia</em>, que en latín significa envidia. Y OpenAI se fue de lleno al cosmos: Sol, Luna, Terra, Astra.
+
+en: Feels like the world's most expensive frat rush. Why the hero complex?
+es: Parece la novatada de fraternidad más cara del mundo. ¿Por qué el complejo de héroe?
+
+en: Perhaps credibility takes centuries to earn, so the shortcut is to borrow it. Slap a Roman name on a two year old startup and suddenly it feels two thousand years old. Instant ancient wisdom, zero history required.
+es: Tal vez la credibilidad tarda siglos en ganarse, así que el atajo es pedirla prestada. Ponle un nombre romano a una startup de dos años y de repente parece tener dos mil. Sabiduría antigua instantánea, cero historia requerida.
+
+en: Every myth needs a hero. One founder, one destiny, one leather jacket, one empire to build. The story gets a cape, a sword, and a launch event with dramatic lighting.
+es: Todo mito necesita un héroe. Un fundador, un destino, una chamarra de piel, un imperio por construir. La historia se lleva una capa, una espada y un evento de lanzamiento con iluminación dramática.
+
+en: Ecclesiastes called it long ago: there is nothing new under the sun. Even if you name your model Sol.
+es: El Eclesiastés lo dijo hace mucho: no hay nada nuevo bajo el sol. Aunque a tu modelo le pongas Sol.
+
+en: Empire language carries a whole worldview inside it. Emperors at the top. Conquest as the goal. A pyramid with one man standing on the point. Those stories also come with an edited cast. Some writers call this borrowing of ancient grandeur "Greek washing."
+es: El lenguaje del imperio trae toda una visión del mundo adentro. Emperadores hasta arriba. La conquista como meta. Una pirámide con un solo hombre parado en la punta. Esas historias también vienen con un reparto editado. Algunos autores le llaman "Greek washing" a esta forma de tomar prestada la grandeza antigua.
+
+en: So when the future of intelligence gets named after emperors, I find myself asking a simple question: whose story are we building into it?
+es: Así que cuando el futuro de la inteligencia lleva nombres de emperadores, me hago una pregunta sencilla: ¿la historia de quién estamos construyendo en él?
+
+en: I would love a future named after builders, healers, teachers, and neighbors. People who lay bricks together and share the table.
+es: Me encantaría un futuro con nombres de constructores, sanadores, maestros y vecinos. Gente que pone ladrillos en equipo y comparte la mesa.
+
+en: Instead, we binge series and documentaries about Elizabeth Holmes, the black turtleneck, the deep voice, the grand myth. We keep casting the emperor as the main character, even when the empire is a blood test that never worked.
+es: En cambio, nos echamos de un jalón series y documentales sobre Elizabeth Holmes, el suéter negro de cuello alto, la voz grave, el gran mito. Seguimos eligiendo al emperador como protagonista, aunque el imperio sea una prueba de sangre que nunca funcionó.
+
+en: <em>Carpe futurum</em>, friends.
+es: <em>Carpe futurum</em>, amigos.
