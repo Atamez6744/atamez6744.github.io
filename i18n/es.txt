@@ -2290,7 +2290,7 @@ es: Avistamiento raro, Austin, Texas
 en: One rare human who speaks <span class="shine">AI</span> and <span class="shine">Spanish</span>.
 es: Una humana poco común que habla <span class="shine">IA</span> y <span class="shine">español</span>.
 
-en: Curious by nature, bold by choice, and driven by a belief that the best ideas, experiences, and joys in life are meant to be shared. Oh and a little AI-pilled.
+en: Curious by nature, bold by choice, and driven by a belief that the best ideas, experiences, and joys in life are meant to be shared. Oh, and a little AI obsessed.
 es: Curiosa por naturaleza, valiente por decisión, y convencida de que las mejores ideas, experiencias y alegrías de la vida son para compartirse. Ah, y un poquito obsesionada con la IA.
 
 en: <a class="btn primary" href="#blog">Read the field notes <span aria-hidden="true">&rarr;</span></a> <a class="btn ghost" href="Alejandra_Tamez_Resume.pdf" target="_blank" rel="noopener">View resume</a>
