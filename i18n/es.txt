@@ -2739,3 +2739,181 @@ es: En cambio, nos echamos de un jalón series y documentales sobre Elizabeth Ho
 
 en: <em>Carpe futurum</em>, friends.
 es: <em>Carpe futurum</em>, amigos.
+
+# ---------------------------------------------------------------- Post: The Smallest Yes: My 2026 in Review
+en: Year in Review
+es: Mi año en resumen
+
+en: Growth
+es: Crecimiento
+
+en: The Smallest Yes: My 2026 in Review
+es: El sí más pequeño: mi 2026 en resumen
+
+en: The Smallest Yes: My 2026 in Review | Ale Tamez
+es: El sí más pequeño: mi 2026 en resumen | Ale Tamez
+
+en: This year taught me that the smallest yes can open the biggest door. What those yeses added up to in 2026, what I learned, and what I intend for 2027.
+es: Este año aprendí que el sí más pequeño puede abrir la puerta más grande. Lo que sumaron esos síes en 2026, lo que aprendí y lo que me propongo para 2027.
+
+en: December 7, 2026 &middot; 4 min read
+es: 7 de diciembre de 2026 &middot; 4 min de lectura
+
+en: This year taught me that the smallest yes can open the biggest door.
+es: Este año aprendí que el sí más pequeño puede abrir la puerta más grande.
+
+en: I said yes to a conference and walked onto the <a href="forrester-keynote.html">Forrester stage</a>, nervous in front of a very technical audience. I loved it. I got to talk about something I am passionate about, and afterward people came over to keep the conversation going. They loved the ideas, and they loved <em>Subtract</em>, the book I mentioned along the way.
+es: Le dije que sí a una conferencia y me subí al <a href="forrester-keynote.html">escenario de Forrester</a>, nerviosa frente a un público muy técnico. Me encantó. Pude hablar de algo que me apasiona, y al terminar la gente se acercó para seguir la conversación. Les encantaron las ideas, y les encantó <em>Subtract</em>, el libro que mencioné en el camino.
+
+en: That yes had company. One small yes led to the next, and by December they added up to a year I am proud of.
+es: Ese sí vino acompañado. Un sí pequeño llevó al siguiente, y para diciembre sumaron un año del que me siento orgullosa.
+
+en: The year in numbers
+es: El año en números
+
+en: Learning and community
+es: Aprendizaje y comunidad
+
+en: <strong>6</strong><span>AI conferences, all attended for free</span>
+es: <strong>6</strong><span>conferencias de IA, todas sin costo</span>
+
+en: <strong>3–4 h</strong><span>of AI training, on average, every week</span>
+es: <strong>3–4 h</strong><span>de capacitación en IA, en promedio, cada semana</span>
+
+en: <strong>9 mo</strong><span>HAL Program with the Hispanic Chamber of Commerce, finished</span>
+es: <strong>9 meses</strong><span>en el Programa HAL de la Cámara de Comercio Hispana, terminado</span>
+
+en: <strong>35+</strong><span>communications written on practical AI adoption</span>
+es: <strong>35+</strong><span>comunicados escritos sobre la adopción práctica de la IA</span>
+
+en: Value created at work
+es: Valor creado en el trabajo
+
+en: <strong>18</strong><span>projects run on the change framework I designed</span>
+es: <strong>18</strong><span>proyectos con el modelo de gestión del cambio que diseñé</span>
+
+en: <strong>10+</strong><span>workshops curated for specific audiences</span>
+es: <strong>10+</strong><span>talleres diseñados para públicos específicos</span>
+
+en: <strong>10+</strong><span>new-hire cohorts welcomed into the company's culture</span>
+es: <strong>10+</strong><span>generaciones de nuevos ingresos integradas a la cultura de la empresa</span>
+
+en: <strong>6</strong><span>recognition awards this year</span>
+es: <strong>6</strong><span>reconocimientos este año</span>
+
+en: The small yeses
+es: Los síes pequeños
+
+en: <strong>June.</strong> Spoke at AI Coders Club.
+es: <strong>Junio.</strong> Hablé en AI Coders Club.
+
+en: <strong>December 8.</strong> Speaking about future-proofing yourself for the AI era.
+es: <strong>8 de diciembre.</strong> Hablo sobre cómo prepararte para el futuro en la era de la IA.
+
+en: <strong>Nine months.</strong> Finished the HAL Program with the Hispanic Chamber of Commerce.
+es: <strong>Nueve meses.</strong> Terminé el Programa HAL de la Cámara de Comercio Hispana.
+
+en: <strong>Community.</strong> Co-led an AI Champions Network and open hours.
+es: <strong>Comunidad.</strong> Co-dirigí una red de AI Champions y sesiones abiertas.
+
+en: <strong>For colleagues.</strong> Secured an Austin Women in Technology sponsorship.
+es: <strong>Para mis colegas.</strong> Conseguí un patrocinio de Austin Women in Technology.
+
+en: <strong>Built.</strong> Lola, my main agents, a bunch of subagents, and this website.
+es: <strong>Construí.</strong> Lola, mis agentes principales, un montón de subagentes y este sitio web.
+
+en: <strong>And.</strong> I wrote more, and I ran more.
+es: <strong>Y además.</strong> Escribí más y corrí más.
+
+en: The value I'm proud of
+es: El valor del que me siento orgullosa
+
+en: At Applied Materials, my work sits where people, change, and AI meet. I help teams adopt new tools and new ways of working, and I build the communities that make the change stick.
+es: En Applied Materials, mi trabajo está donde se juntan las personas, el cambio y la IA. Ayudo a los equipos a adoptar nuevas herramientas y nuevas formas de trabajar, y construyo las comunidades que hacen que el cambio se quede.
+
+en: A shared way to lead change
+es: Una forma compartida de liderar el cambio
+
+en: I designed and put into practice a standard organizational change management framework for Global Supply Chain. It drove adoption readiness across 18 projects, with shared templates, channels, and ownership models. Teams now work from common expectations instead of rebuilding their approach on their own.
+es: Diseñé y puse en práctica un modelo estándar de gestión del cambio organizacional para Global Supply Chain. Impulsó la preparación para la adopción en 18 proyectos, con plantillas, canales y modelos de responsabilidad compartidos. Ahora los equipos trabajan con expectativas comunes en lugar de reconstruir su enfoque cada uno por su cuenta.
+
+en: Accelerating AI adoption
+es: Acelerar la adopción de la IA
+
+en: Mentored in the AI Productivity Bootcamp. Leadership adopted my recommendations for the third cohort: mentor onboarding, templates, FAQs, use-case analysis, and ROI.
+es: Fui mentora en el AI Productivity Bootcamp. La dirección adoptó mis recomendaciones para la tercera generación: integración de mentores, plantillas, preguntas frecuentes, análisis de casos de uso y retorno de inversión.
+
+en: Led the Austin cohort showcase end to end and earned site-wide recognition for it.
+es: Dirigí de principio a fin la presentación de resultados de la generación de Austin y recibí un reconocimiento de todo el sitio por ello.
+
+en: Helped the CIO's team with Copilot best practices and standard operating procedures.
+es: Apoyé al equipo del CIO con mejores prácticas y procedimientos estándar para Copilot.
+
+en: Led the AI Center of Excellence communications campaign and the rollout of Copilot and Claude seats, tracking usage and adoption.
+es: Dirigí la campaña de comunicación del Centro de Excelencia de IA y la asignación de licencias de Copilot y Claude, con seguimiento del uso y la adopción.
+
+en: Culture and belonging
+es: Cultura y pertenencia
+
+en: I helped more than 10 new-hire cohorts connect earlier to the company's culture, employee resource groups, and networks. As a board member of the DREAM employee resource group, I advanced disability inclusion and accessibility with events on neurodiversity, color blindness, and living with multiple sclerosis.
+es: Ayudé a más de 10 generaciones de nuevos ingresos a conectar antes con la cultura de la empresa, sus grupos de recursos para empleados y sus redes. Como miembro del consejo del grupo de recursos para empleados DREAM, impulsé la inclusión de personas con discapacidad y la accesibilidad con eventos sobre neurodiversidad, daltonismo y vivir con esclerosis múltiple.
+
+en: A door for women in tech
+es: Una puerta para las mujeres en tecnología
+
+en: I started and secured the company's sponsorship of Austin Women in Technology. It unlocked 10 memberships that give women colleagues networking, mentoring, and leadership development outside the company, where there were no programs for them before.
+es: Inicié y conseguí el patrocinio de la empresa a Austin Women in Technology. Abrió 10 membresías que dan a mis colegas mujeres networking, mentoría y desarrollo de liderazgo fuera de la empresa, donde antes no había programas para ellas.
+
+en: More on how I did it: <a href="../case-studies/ai-bootcamp.html">the AI Bootcamp case study</a> and <a href="../case-studies/copilot-enablement-at-scale.html">Copilot enablement at scale</a>.
+es: Más sobre cómo lo hice: <a href="../case-studies/ai-bootcamp.html">el caso de estudio del AI Bootcamp</a> y <a href="../case-studies/copilot-enablement-at-scale.html">la adopción de Copilot a escala</a>.
+
+en: “High impact player.”
+es: “Una persona de alto impacto.”
+
+en: That's what a senior director called me, for connecting Procurement with people, ideas, and AI. It was one of six recognitions this year, including an award for the AI Productivity Showcase and a note from our Chief of AI.
+es: Así me llamó un director sénior por conectar a Compras con personas, ideas e IA. Fue uno de seis reconocimientos este año, que incluyen un premio por el AI Productivity Showcase y una nota de nuestro director de IA.
+
+en: What I believe
+es: Lo que creo
+
+en: I go beyond my role to build systems, communities, and conditions that help others succeed.
+es: Voy más allá de mi puesto para construir sistemas, comunidades y condiciones que ayudan a otros a tener éxito.
+
+en: <strong>The bottom line and customer success are tied to a culture where people can thrive, feel safe to experiment, and be fully themselves.</strong>
+es: <strong>Los resultados del negocio y el éxito de los clientes van de la mano de una cultura donde las personas pueden crecer, sentirse seguras para experimentar y ser plenamente ellas mismas.</strong>
+
+en: People opened doors this year simply because I asked. When you help others, people help you too.
+es: Este año la gente me abrió puertas simplemente porque se lo pedí. Cuando ayudas a otros, la gente también te ayuda.
+
+en: My AI community sharpens me and keeps me at the frontier.
+es: Mi comunidad de IA me hace mejor y me mantiene a la vanguardia.
+
+en: What matters most
+es: Lo que más importa
+
+en: Then came thirty days that rearranged everything. My dad, my hero, grew weaker day by day. I came out of those days certain about what matters most, and certain about living in alignment with it.
+es: Luego llegaron treinta días que lo reacomodaron todo. Mi papá, mi héroe, se fue debilitando día con día. Salí de esos días segura de lo que más importa, y segura de vivir en congruencia con eso.
+
+en: “How we spend our days is, of course, how we spend our lives.” <cite>Annie Dillard</cite>
+es: “La forma en que pasamos nuestros días es, por supuesto, la forma en que pasamos nuestra vida.” <cite>Annie Dillard</cite>
+
+en: I want my days to create value, to keep me learning, and to match what I am good at, what I value, and what I am passionate about. That is how I build a beautiful life.
+es: Quiero que mis días creen valor, que me mantengan aprendiendo y que estén alineados con lo que hago bien, lo que valoro y lo que me apasiona. Así construyo una vida bonita.
+
+en: Creating value in many places and serving others is my whole mission in life. I want to be in rooms where I am the least knowledgeable person and learn from everyone there.
+es: Crear valor en muchos lugares y servir a los demás es toda mi misión en la vida. Quiero estar en espacios donde yo sea quien menos sabe y aprender de todos los que están ahí.
+
+en: Three intentions for 2027
+es: Tres intenciones para 2027
+
+en: Stand in rooms where I know the least. Learn from everyone in them.
+es: Estar en espacios donde soy quien menos sabe. Aprender de todos los que están ahí.
+
+en: Always keep growing, and keep going.
+es: Seguir creciendo siempre, y seguir adelante.
+
+en: Serve first. Create value in many places, and trust that what goes around comes around.
+es: Servir primero. Crear valor en muchos lugares y confiar en que todo lo que das, regresa.
+
+en: <em>What goes around comes around.</em>
+es: <em>Todo lo que das, regresa.</em>
