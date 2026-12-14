@@ -2917,3 +2917,97 @@ es: Servir primero. Crear valor en muchos lugares y confiar en que todo lo que d
 
 en: <em>What goes around comes around.</em>
 es: <em>Todo lo que das, regresa.</em>
+
+# ---------------------------------------------------------------- Post: The Q&A Ran Longer Than the Talk
+en: Self-awareness
+es: Autoconocimiento
+
+en: The Q&amp;A Ran Longer Than the Talk
+es: La ronda de preguntas duró más que la charla
+
+en: The Q&A Ran Longer Than the Talk
+es: La ronda de preguntas duró más que la charla
+
+en: The Q&amp;A Ran Longer Than the Talk | Ale Tamez
+es: La ronda de preguntas duró más que la charla | Ale Tamez
+
+en: I gave a talk at Capital Factory, and the questions almost outlasted it. What the room taught me about storytelling, self-awareness, and AI as a mirror.
+es: Di una charla en Capital Factory y las preguntas casi duraron más que ella. Lo que esa sala me enseñó sobre contar historias, el autoconocimiento y la IA como espejo.
+
+en: December 14, 2026 &middot; 3 min read
+es: 14 de diciembre de 2026 &middot; 3 min de lectura
+
+en: Ale speaking at a podium beside the glowing Capital Factory logo, with a slide titled The workforce is sending a signal on a screen behind her.
+es: Ale hablando en un podio junto al logo iluminado de Capital Factory, con una diapositiva titulada The workforce is sending a signal en la pantalla detrás de ella.
+
+en: Speaking at Capital Factory in Austin, December 2026.
+es: Hablando en Capital Factory en Austin, diciembre de 2026.
+
+en: This month I gave a talk at Capital Factory called <em>From Individual Contributor to Work Orchestrator</em>. I already wrote about the ideas in it. This post is about something else: what happened in the room, and what it taught me.
+es: Este mes di una charla en Capital Factory llamada <em>From Individual Contributor to Work Orchestrator</em>. Ya escribí sobre las ideas que compartí. Este post es sobre otra cosa: lo que pasó en la sala y lo que me enseñó.
+
+en: I love practicing the craft
+es: Me encanta practicar el oficio
+
+en: I am working on my storytelling, and I love it. Every talk is a rehearsal for the next one. Like a musician learning a room, I watch where people lean in, where they go quiet, and which story makes them reach for a pen. I am still learning, and that is my favorite part.
+es: Estoy trabajando en mi forma de contar historias, y me encanta. Cada charla es un ensayo para la siguiente. Como un músico que aprende a leer una sala, observo dónde la gente se inclina hacia adelante, dónde se queda en silencio y qué historia los hace sacar la pluma. Sigo aprendiendo, y esa es mi parte favorita.
+
+en: The Q&amp;A almost outran the talk
+es: Las preguntas casi le ganaron a la charla
+
+en: I did not expect the feedback I got. The questions kept coming, and the Q&amp;A ran almost as long as the presentation itself. Afterward, more people reached out than I could have imagined, and I am still answering messages.
+es: No esperaba los comentarios que recibí. Las preguntas no paraban, y la ronda de preguntas duró casi tanto como la presentación. Después, me escribió mucha más gente de la que imaginé, y todavía sigo respondiendo mensajes.
+
+en: The questions were not about tools. People are hungry to understand where this is heading. What is human work worth now? How do you stay unique when a machine can draft, code, and summarize?
+es: Las preguntas no eran sobre herramientas. La gente tiene hambre de entender hacia dónde va todo esto. ¿Cuánto vale ahora el trabajo humano? ¿Cómo sigues siendo único cuando una máquina puede redactar, programar y resumir?
+
+en: Borrowed ideas, lived experience
+es: Ideas prestadas, experiencia vivida
+
+en: Many of the concepts I shared are borrowed. I learned them from people like Jeremy Utley and Tasha Eurich, along with many other writers and researchers I have followed for the last two years. What I added is my own experience. I have lived this shift in my own work: from waiting for the assignment to noticing the problem and owning it. That is how you truly stand out.
+es: Muchos de los conceptos que compartí son prestados. Los aprendí de personas como Jeremy Utley y Tasha Eurich, y de muchos otros escritores e investigadores que he seguido en los últimos dos años. Lo que yo agregué es mi propia experiencia. He vivido este cambio en mi propio trabajo: de esperar la asignación a notar el problema y hacerme cargo de él. Así es como de verdad destacas.
+
+en: Who are you?
+es: ¿Quién eres?
+
+en: Underneath almost every answer I gave that night was one question. Who are you? What are you about? What are your values? What do you stand for?
+es: Debajo de casi cada respuesta que di esa noche había una sola pregunta. ¿Quién eres? ¿De qué se trata tu vida? ¿Cuáles son tus valores? ¿Qué defiendes?
+
+en: If you cannot answer those, it is very hard to build the emotional intelligence you need to know where you are heading. Self-awareness comes first. Direction follows.
+es: Si no puedes responderlas, es muy difícil desarrollar la inteligencia emocional que necesitas para saber hacia dónde vas. Primero viene el autoconocimiento. Después, la dirección.
+
+en: And the answers change. Who you were five or ten years ago may not be who you are today. We keep evolving, so the questions deserve a fresh look. As this year comes to an end, it is the right time to sit with them.
+es: Y las respuestas cambian. Quien eras hace cinco o diez años quizá no sea quien eres hoy. Seguimos evolucionando, así que las preguntas merecen una mirada nueva. Ahora que el año termina, es el momento ideal para sentarte con ellas.
+
+en: AI is a mirror
+es: La IA es un espejo
+
+en: Here is one place to start. AI is a truth serum, a mirror held up to ourselves. Think about everything you have put in, and all the data your AI tools have gathered about:
+es: Aquí hay un lugar para empezar. La IA es un suero de la verdad, un espejo frente a nosotros mismos. Piensa en todo lo que le has dado y en todos los datos que tus herramientas de IA han reunido sobre:
+
+en: who you talk to and what you ask about
+es: con quién hablas y sobre qué preguntas
+
+en: where you spend your time
+es: en qué inviertes tu tiempo
+
+en: what your routines are
+es: cuáles son tus rutinas
+
+en: what your hobbies are
+es: cuáles son tus pasatiempos
+
+en: where you spend your money
+es: en qué gastas tu dinero
+
+en: Together, that is a clue to the person you are, regardless of who you say you are. If the reflection surprises you, good. Now you can see the gap between what you value and how you live, and you can choose to close it.
+es: Todo eso junto es una pista de la persona que eres, sin importar quién dices ser. Si el reflejo te sorprende, qué bueno. Ahora puedes ver la distancia entre lo que valoras y cómo vives, y puedes elegir acortarla.
+
+en: Grateful for the room
+es: Agradecida con la sala
+
+en: It is an honor and a privilege to stand in front of people who give you their time and attention. I do not take it lightly. Thank you to Capital Factory for the community it builds in Austin, a place where people show up, ask brave questions, and keep the conversation going long after the last slide.
+es: Es un honor y un privilegio estar frente a personas que te regalan su tiempo y su atención. No lo tomo a la ligera. Gracias a Capital Factory por la comunidad que construye en Austin, un lugar donde la gente se presenta, hace preguntas valientes y mantiene viva la conversación mucho después de la última diapositiva.
+
+en: Before the year ends, take an hour with the mirror. What does it say about who you are?
+es: Antes de que termine el año, tómate una hora frente al espejo. ¿Qué dice sobre quién eres?
