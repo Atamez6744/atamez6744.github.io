@@ -3,21 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Soul Wired | Alejandra Tamez de la Garza</title>
-  <meta name="description" content="Hi, I'm Ale. I help people make the unfamiliar feel possible, especially with AI, and I write about people, faith, family, and life between two cultures.">
+  <title>Alejandra Tamez | AI Strategy &amp; Organizational Change Consultant</title>
+  <meta name="description" content="I help business leaders translate AI capabilities into business strategy, redesigned work, and measurable outcomes. AI strategy and organizational change consulting from Austin, Texas.">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="icon" type="image/png" href="favicon.png">
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Soul Wired | Alejandra Tamez de la Garza">
-  <meta property="og:description" content="Hi, I'm Ale. I help people make the unfamiliar feel possible, especially with AI, and I write about people, faith, family, and life between two cultures.">
+  <meta property="og:title" content="Alejandra Tamez | AI Strategy &amp; Organizational Change Consultant">
+  <meta property="og:description" content="I help business leaders translate AI capabilities into business strategy, redesigned work, and measurable outcomes. AI strategy and organizational change consulting from Austin, Texas.">
   <meta property="og:image" content="https://alejandratamez.com/social-preview.jpg">
   <meta property="og:url" content="https://alejandratamez.com/">
   <meta property="og:site_name" content="Soul Wired">
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Soul Wired | Alejandra Tamez de la Garza">
-  <meta name="twitter:description" content="Hi, I'm Ale. I help people make the unfamiliar feel possible, especially with AI, and I write about people, faith, family, and life between two cultures.">
+  <meta name="twitter:title" content="Alejandra Tamez | AI Strategy &amp; Organizational Change Consultant">
+  <meta name="twitter:description" content="I help business leaders translate AI capabilities into business strategy, redesigned work, and measurable outcomes. AI strategy and organizational change consulting from Austin, Texas.">
   <meta name="twitter:image" content="https://alejandratamez.com/social-preview.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -133,7 +133,83 @@
     body .home-footer { padding: 0 0 48px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; color: var(--fg-muted); border: 0; background: none; }
     .home-footer p { margin: 0; }
 
+
+    /* ---- consultant home: added sections ---- */
+    body .strip .nav-cta { background: var(--fg-marigold); color: var(--fg-ink); padding: 8px 16px; border-radius: 999px; text-decoration: none; font-weight: 700; }
+    body .strip .nav-cta:hover { background: var(--fg-paper); }
+    .proof-line { display: flex; align-items: center; gap: 12px; margin: -8px 0 30px; font-weight: 600; }
+    .proof-line .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--fg-teal); box-shadow: 0 0 0 5px rgba(46, 230, 208, 0.2); flex-shrink: 0; }
+
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 3px solid var(--fg-paper); border-bottom: 3px solid var(--fg-paper); margin-bottom: 88px; }
+    .stats div { padding: 24px 18px; border-right: 1px dashed rgba(203, 194, 234, 0.4); }
+    .stats div:last-child { border-right: 0; }
+    .stats strong { display: block; font-family: var(--fg-display); font-size: clamp(2rem, 4vw, 3rem); line-height: 1; font-weight: 800; color: var(--fg-marigold); margin-bottom: 6px; }
+    .stats div:nth-child(2) strong { color: var(--fg-teal); }
+    .stats div:nth-child(3) strong { color: var(--fg-magenta); }
+    .stats div:nth-child(4) strong { color: var(--fg-lilac); }
+    .stats span { color: var(--fg-muted); font-size: 0.95rem; }
+
+    .block { margin-bottom: 88px; }
+    .block .notes { margin-bottom: 0; }
+    .intro { font-size: 1.2rem; color: var(--fg-muted); max-width: 60ch; margin: 0 0 32px; }
+    .intro strong { color: var(--fg-paper); }
+
+    .method { list-style: none; padding: 0; margin: 0 0 28px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; counter-reset: step; }
+    .method li { background: var(--fg-ink-2); border-top: 6px solid var(--fg-lilac); border-radius: 6px; padding: 22px 18px; counter-increment: step; }
+    .method li:nth-child(1) { border-color: var(--fg-teal); }
+    .method li:nth-child(2) { border-color: var(--fg-marigold); }
+    .method li:nth-child(3) { border-color: var(--fg-magenta); }
+    .method li:nth-child(4) { border-color: var(--fg-lilac); }
+    .method li:nth-child(5) { border-color: var(--fg-paper); }
+    .method li::before { content: "0" counter(step); display: block; font-family: var(--fg-mono); font-size: 0.75rem; letter-spacing: 0.12em; color: var(--fg-muted); margin-bottom: 10px; }
+    body .method h3 { font-size: 1.25rem; line-height: 1.1; margin: 0 0 8px; }
+    .method p { margin: 0; color: var(--fg-muted); font-size: 0.98rem; }
+    .flywheel-note { color: var(--fg-muted); margin: 0; }
+    .flywheel-note a { color: var(--fg-marigold); font-weight: 700; }
+
+    .offers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 24px; }
+    .offer { background: var(--fg-paper); color: var(--fg-ink); border-radius: 6px; padding: 30px 28px; display: flex; flex-direction: column; box-shadow: 10px 10px 0 var(--fg-teal); }
+    .offer:nth-child(2) { box-shadow: 10px 10px 0 var(--fg-magenta); }
+    .offer:nth-child(3) { box-shadow: 10px 10px 0 var(--fg-marigold); }
+    .offer .mono { color: var(--fg-ink-3); display: block; margin-bottom: 12px; }
+    body .offer h3 { color: var(--fg-ink); font-size: 1.7rem; line-height: 1.05; margin: 0 0 10px; }
+    .offer .offer-q { font-style: italic; margin: 0 0 16px; }
+    .offer ul { margin: 0 0 18px; padding-left: 20px; flex-grow: 1; }
+    .offer li { margin-bottom: 6px; font-size: 1rem; }
+    .offer .outcome { margin: 0; padding-top: 14px; border-top: 2px solid var(--fg-ink); font-weight: 700; font-size: 1rem; }
+    .also { color: var(--fg-muted); margin: 36px 0 0; }
+    .also strong { color: var(--fg-paper); }
+
+    .proof { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .proof a { background: var(--fg-ink-2); border: 2px solid var(--fg-lilac); border-radius: 22px; padding: 28px 26px; text-decoration: none; display: flex; flex-direction: column; transition: transform 0.25s ease; }
+    .proof a:nth-child(1) { border-color: var(--fg-teal); }
+    .proof a:nth-child(2) { border-color: var(--fg-magenta); }
+    .proof a:nth-child(3) { border-color: var(--fg-marigold); }
+    .proof a:hover { transform: translateY(-4px); }
+    .proof .mono { color: var(--fg-teal); display: block; margin-bottom: 12px; }
+    .proof a:nth-child(2) .mono { color: var(--fg-magenta); }
+    .proof a:nth-child(3) .mono { color: var(--fg-marigold); }
+    body .proof h3 { font-size: 1.5rem; line-height: 1.1; margin: 0 0 10px; }
+    .proof p { margin: 0 0 18px; color: var(--fg-muted); flex-grow: 1; font-size: 1rem; }
+    .proof .read-more { margin-top: auto; }
+
+    body .band.mission blockquote { font-size: clamp(1.6rem, 3.2vw, 2.6rem); line-height: 1.12; max-width: 30ch; }
+
+    @media (max-width: 960px) {
+      .method { grid-template-columns: repeat(2, 1fr); }
+      .offers, .proof { grid-template-columns: 1fr; }
+      .stats { grid-template-columns: repeat(2, 1fr); }
+      .stats div:nth-child(2) { border-right: 0; }
+      .stats div:nth-child(-n+2) { border-bottom: 1px dashed rgba(203, 194, 234, 0.4); }
+    }
+    @media (max-width: 520px) {
+      .method { grid-template-columns: 1fr; }
+    }
+
     @media (max-width: 860px) {
+      body .strip nav { flex-wrap: wrap; max-width: 100%; }
+      body .strip .nav-links { flex-wrap: wrap; gap: 12px 16px; margin-left: 0; }
+      body .strip .lang-switch { margin-left: 0; }
       .hero { grid-template-columns: 1fr; }
       .portrait { max-width: 440px; margin: 0 auto; }
       .notes, .home-posts { grid-template-columns: 1fr; }
@@ -201,10 +277,13 @@
     <a href="index.html" class="nav-logo sw-logo sw-mast" aria-label="Soul Wired, home"><span class="sw-soul">Soul</span><span class="sw-wired">wired</span><span class="sw-cur" aria-hidden="true"></span></a>
     <nav aria-label="Primary">
       <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#proof">Case studies</a></li>
+        <li><a href="tools/">Toolkit</a></li>
+        <li><a href="blog/">Writing</a></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="blog/">Blog</a></li>
-        <li><a href="Alejandra_Tamez_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#contact" class="nav-cta">Book a call</a></li>
       </ul>
       <!-- i18n:switch --><div class="lang-switch" role="group" aria-label="Language / Idioma"><span aria-current="true">EN</span><a href="es/index.html" hreflang="es" lang="es" aria-label="Ver en español">ES</a></div><!-- /i18n:switch -->
     </nav>
@@ -212,47 +291,160 @@
 
   <section class="hero" id="home" aria-labelledby="title">
     <div>
-      <p class="mono kicker">Rare sighting, Austin, Texas</p>
-      <h1 id="title">Where people, stories, and technology <span class="shine">connect</span>.</h1>
-      <p class="lede">Curious by nature, bold by choice, and driven by a belief that the best ideas, experiences, and joys in life are meant to be shared. Oh, and a little AI obsessed.</p>
+      <p class="mono kicker">AI strategy &amp; organizational change consultant &middot; Austin, Texas</p>
+      <h1 id="title">Turn AI into <span class="shine">results</span>, not just licenses.</h1>
+      <p class="lede">I help business leaders translate AI capabilities into business strategy, redesigned work, and measurable outcomes.</p>
+      <p class="proof-line"><span class="dot" aria-hidden="true"></span>94% sustained AI adoption across 13,000+ enterprise seats.</p>
       <div class="actions">
-        <a class="btn primary" href="#blog">Read the field notes <span aria-hidden="true">&rarr;</span></a>
-        <a class="btn ghost" href="Alejandra_Tamez_Resume.pdf" target="_blank" rel="noopener">View resume</a>
+        <a class="btn primary" href="https://calendly.com/alejandratamez" target="_blank" rel="noopener" onclick="if (window.Calendly) { Calendly.initPopupWidget({url: 'https://calendly.com/alejandratamez'}); return false; }">Book a strategy call <span aria-hidden="true">&rarr;</span></a>
+        <a class="btn ghost" href="#approach">See how I work</a>
       </div>
     </div>
 
     <figure class="portrait">
       <div class="halo" aria-hidden="true"></div>
       <img src="headshot-2026.png" alt="Black and white portrait of Ale Tamez, smiling" width="480" height="480">
-      <span class="stamp" aria-hidden="true">Certified<br>unicorn</span>
-      <figcaption class="mono">Specimen No. 39, photographed in good light</figcaption>
+      <span class="stamp" aria-hidden="true">94%<br>sustained<br>adoption</span>
+      <figcaption class="mono">Alejandra (Ale) Tamez de la Garza</figcaption>
     </figure>
   </section>
 
-  <section class="specimen" aria-labelledby="card-title">
-    <header>
-      <h2 id="card-title">Specimen card</h2>
-      <span class="mono">Filed by the herd</span>
-    </header>
-    <dl>
-      <dt>Common name</dt><dd>Ale (Alejandra Tamez)</dd>
-      <dt>Scientific name</dt><dd><span class="sci">Homo sapiens connectus</span></dd>
-      <dt>Habitat</dt><dd>Austin, Texas, with two dogs for company</dd>
-      <dt>Plumage</dt><dd>Bold, colorful, ingenious, and unapologetically itself</dd>
-      <dt>Diet</dt><dd>Curiosity, good questions, and intricate systems to untangle</dd>
-      <dt>Rare trait</dt><dd>Fluent in English and Spanish, and teaches Microsoft Copilot to whole organizations</dd>
-      <dt>Conservation status</dt><dd>Thriving, and busy multiplying empathy</dd>
-    </dl>
+  <section class="stats" aria-label="Results at a glance">
+    <div><strong>94%</strong><span>sustained AI adoption</span></div>
+    <div><strong>13,000+</strong><span>enterprise seats enabled</span></div>
+    <div><strong>~200</strong><span>AI champions trained and leading</span></div>
+    <div><strong>80+</strong><span>training sessions delivered</span></div>
+  </section>
+
+  <section class="block" id="problem" aria-labelledby="problem-title">
+    <div class="section-head">
+      <div>
+        <span class="mono">The problem I solve</span>
+        <h2 id="problem-title">Most organizations bought AI. Few changed how work gets done.</h2>
+      </div>
+    </div>
+    <p class="intro">Turning on a license is not the same as building a habit. That gap between <strong>activated</strong> and <strong>habitual</strong> is where the return on AI quietly disappears.</p>
+    <div class="notes">
+      <article class="note">
+        <span class="mono">Symptom 01</span>
+        <h3>Everyone has it. Few use it.</h3>
+        <p>Launch week looked great. Three months later, AI is a tab people opened once and forgot.</p>
+      </article>
+      <article class="note">
+        <span class="mono">Symptom 02</span>
+        <h3>Forty ideas, no priorities.</h3>
+        <p>Every team has an AI wish list. Nobody has agreed which five use cases are worth doing first.</p>
+      </article>
+      <article class="note">
+        <span class="mono">Symptom 03</span>
+        <h3>Great dashboards, no ROI story.</h3>
+        <p>Usage is up, but no one can tell the CFO what the business actually got for the spend.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="approach" aria-labelledby="approach-title">
+    <div class="section-head">
+      <div>
+        <span class="mono">How I do it</span>
+        <h2 id="approach-title">The Enablement Flywheel</h2>
+      </div>
+    </div>
+    <p class="intro">A five-stage method that builds momentum instead of spending it in one launch event. Each stage makes the next one possible, so adoption keeps compounding after the kickoff is over.</p>
+    <ol class="method">
+      <li><h3>Access</h3><p>The right tools, policies, and guardrails, so people can start safely.</p></li>
+      <li><h3>Adoption</h3><p>Champions, communication, and quick wins that turn trying into using.</p></li>
+      <li><h3>Proficiency</h3><p>Role-based skills that turn using into using well.</p></li>
+      <li><h3>New Ways of Working</h3><p>Redesigned workflows, so AI changes how work gets done, not just how fast.</p></li>
+      <li><h3>Business Reengineering</h3><p>Measurable outcomes that feed the next round of investment.</p></li>
+    </ol>
+    <p class="flywheel-note">Grounded in Prosci ADKAR change management, because technology changes fast but people change at human speed. <a href="tools/flywheel-readiness.html">Check where your organization stands &rarr;</a></p>
+  </section>
+
+  <section class="block" id="services" aria-labelledby="services-title">
+    <div class="section-head">
+      <div>
+        <span class="mono">Ways to work together</span>
+        <h2 id="services-title">Strategy, redesigned work, measurable outcomes.</h2>
+      </div>
+    </div>
+    <div class="offers">
+      <article class="offer">
+        <span class="mono">01 &middot; Business strategy</span>
+        <h3>AI Strategy Sprint</h3>
+        <p class="offer-q">"Where should AI actually go to work in our business?"</p>
+        <ul>
+          <li>Leadership alignment on goals and risks</li>
+          <li>A prioritized AI use case portfolio</li>
+          <li>A practical roadmap with owners and milestones</li>
+        </ul>
+        <p class="outcome">You leave with a plan your leaders agree on.</p>
+      </article>
+      <article class="offer">
+        <span class="mono">02 &middot; Redesigned work</span>
+        <h3>Adoption &amp; Work Redesign</h3>
+        <p class="offer-q">"We rolled it out. Why isn't anyone's work different?"</p>
+        <ul>
+          <li>A Champions network that teaches it forward</li>
+          <li>Role-based enablement and habit design</li>
+          <li>Workflows redesigned around people and AI together</li>
+        </ul>
+        <p class="outcome">AI becomes part of how your teams work every day.</p>
+      </article>
+      <article class="offer">
+        <span class="mono">03 &middot; Measurable outcomes</span>
+        <h3>AI Value Measurement</h3>
+        <p class="offer-q">"What did we actually get for this investment?"</p>
+        <ul>
+          <li>Adoption and proficiency baselines</li>
+          <li>A value model that links usage to business results</li>
+          <li>An executive scorecard you can take to the board</li>
+        </ul>
+        <p class="outcome">You can prove the return and know where to invest next.</p>
+      </article>
+    </div>
+    <p class="also"><strong>Also available:</strong> keynotes and leadership workshops on AI, change, and the human side of transformation, in English or Spanish. Recent stages include Forrester and Capital Factory.</p>
+  </section>
+
+  <section class="block" id="proof" aria-labelledby="proof-title">
+    <div class="section-head">
+      <div>
+        <span class="mono">Proof, not promises</span>
+        <h2 id="proof-title">Case studies &amp; tools</h2>
+      </div>
+      <a href="projects.html" class="see-all">See all projects &rarr;</a>
+    </div>
+    <div class="proof">
+      <a href="case-studies/copilot-enablement-at-scale.html">
+        <span class="mono">Case study</span>
+        <h3>Copilot Enablement at Scale</h3>
+        <p>How a ~200-person Champions network and the Enablement Flywheel took a Fortune 500 manufacturer to 94% sustained adoption across 13,000+ seats.</p>
+        <span class="read-more">Read the case study &rarr;</span>
+      </a>
+      <a href="case-studies/ai-bootcamp.html">
+        <span class="mono">Case study</span>
+        <h3>The 10-Day AI Bootcamp</h3>
+        <p>Fifteen minutes a day, one new habit at a time. It spread by word of mouth, with no mandate and no training calendar.</p>
+        <span class="read-more">Read the case study &rarr;</span>
+      </a>
+      <a href="tools/">
+        <span class="mono">Free toolkit</span>
+        <h3>Frameworks you can click</h3>
+        <p>Try my methods yourself: the Flywheel Check, Use Case Prioritizer, AI Value Calculator, and Prompt Builder.</p>
+        <span class="read-more">Open the toolkit &rarr;</span>
+      </a>
+    </div>
   </section>
 
   <section id="blog" aria-labelledby="notes-title">
     <div class="section-head">
       <div>
-        <span class="mono">Latest field notes</span>
-        <h2 id="notes-title">From the blog</h2>
+        <span class="mono">Soul Wired &middot; the writing</span>
+        <h2 id="notes-title">Where AI, human behavior, and business performance meet</h2>
       </div>
       <a href="blog/" class="see-all">See all posts &rarr;</a>
     </div>
+    <p class="intro">I'm an organizational strategist exploring the intersection of artificial intelligence, human behavior, and business performance. This is where I think out loud.</p>
     <div class="home-posts">
         <!-- home-posts -->
         <a href="blog/the-qa-ran-longer-than-the-talk.html" class="home-post featured has-image">
@@ -318,36 +510,18 @@
     </div>
   </section>
 
-  <section class="notes" aria-label="Sightings">
-    <article class="note">
-      <span class="mono">Sighting 01</span>
-      <h3>Teaches the herd</h3>
-      <p>Leads GenAI enablement at Applied Materials and builds the Champions Network that teaches it forward.</p>
-    </article>
-    <article class="note">
-      <span class="mono">Sighting 02</span>
-      <h3>Certified to change</h3>
-      <p>Prosci ADKAR certified, which means she studies how people move from curious to capable.</p>
-    </article>
-    <article class="note">
-      <span class="mono">Sighting 03</span>
-      <h3>Spotted on stage</h3>
-      <p>Keynote speaker at the Forrester IT conference, where the audience got a fabulous dose of human magic.</p>
-    </article>
-  </section>
-
-  <section class="band">
-    <blockquote>Every tool we build is only as magical as the <em>human</em> holding it.</blockquote>
-    <p class="mono">Margin is where life happens.</p>
+  <section class="band mission">
+    <blockquote>I help people and organizations discover what they are capable of becoming, and equip them to act on that potential while preserving what makes us <em>human</em>.</blockquote>
+    <p class="mono">Why I do this work</p>
   </section>
 
   <section class="hola" id="contact" aria-labelledby="hola-title">
     <div>
-      <h2 id="hola-title">Say hola</h2>
-      <p>Want to talk about a post, invite me to speak, or just say hi? I'd love to hear from you.</p>
+      <h2 id="hola-title">Let's talk about your AI strategy</h2>
+      <p>Tell me where you are: just licensed, stuck after launch, or ready to prove the value. A 30-minute call is enough to find your next move. Speaking invitations are welcome too.</p>
     </div>
     <div class="actions">
-      <a class="btn primary" href="https://calendly.com/alejandratamez" target="_blank" rel="noopener" onclick="if (window.Calendly) { Calendly.initPopupWidget({url: 'https://calendly.com/alejandratamez'}); return false; }">Let's chat</a>
+      <a class="btn primary" href="https://calendly.com/alejandratamez" target="_blank" rel="noopener" onclick="if (window.Calendly) { Calendly.initPopupWidget({url: 'https://calendly.com/alejandratamez'}); return false; }">Book a strategy call</a>
       <a class="btn ghost" href="mailto:hola@alejandratamez.com">Email me</a>
       <a class="btn ghost" href="https://www.linkedin.com/in/alejandra-tamez-delagarza/" target="_blank" rel="noopener">LinkedIn</a>
     </div>

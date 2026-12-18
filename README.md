@@ -1,6 +1,6 @@
 # alejandratamez.com
 
-**Alejandra (Ale) Tamez de la Garza**: GenAI Enablement Lead · Change Catalyst · Bridge Builder · Austin, TX
+**Alejandra (Ale) Tamez de la Garza**: AI Strategy & Organizational Change Consultant · Austin, TX
 
 > *I translate complex systems into human possibility.*
 
