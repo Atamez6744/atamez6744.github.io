@@ -364,8 +364,8 @@ es: Aquí es donde las ideas se vuelven impacto. Cada proyecto cuenta una histor
 en: Flagship Project
 es: Proyecto insignia
 
-en: The full story of driving 94% sustained adoption across 13,000+ seats at Applied Materials. This project encompassed building a 200-person Champions network running open office hours, FAQs, SOPs, and AI gamification, designing the Enablement Flywheel methodology, and creating a training engine that met people where they were — not where the org chart said they should be.
-es: La historia completa de cómo logramos 94% de adopción sostenida en más de 13,000 licencias en Applied Materials. Este proyecto incluyó crear una red de 200 Champions con horarios de consulta abiertos, preguntas frecuentes, procedimientos (SOPs) y gamificación de IA; diseñar la metodología Enablement Flywheel; y construir un motor de capacitación que llegó a las personas donde estaban — no donde el organigrama decía que deberían estar.
+en: The full story of driving 94% sustained adoption across 13,000+ seats at a Fortune 500 manufacturer. This project encompassed building a 200-person Champions network running open office hours, FAQs, SOPs, and AI gamification, designing the Enablement Flywheel methodology, and creating a training engine that met people where they were — not where the org chart said they should be.
+es: La historia completa de cómo logramos 94% de adopción sostenida en más de 13,000 licencias en una empresa manufacturera Fortune 500. Este proyecto incluyó crear una red de 200 Champions con horarios de consulta abiertos, preguntas frecuentes, procedimientos (SOPs) y gamificación de IA; diseñar la metodología Enablement Flywheel; y construir un motor de capacitación que llegó a las personas donde estaban — no donde el organigrama decía que deberían estar.
 
 en: Adoption Rate
 es: Tasa de adopción
@@ -496,8 +496,8 @@ es: Plataforma de Innovación Eureka
 en: Concept / Pitched
 es: Concepto / Presentado
 
-en: An employee innovation platform concept pitched to HR leadership at Applied Materials. Eureka was designed to connect culture to business outcomes by giving every employee a voice in how AI tools are applied to real work challenges. Received positive executive reception.
-es: Un concepto de plataforma de innovación para colaboradores, presentado al liderazgo de Recursos Humanos de Applied Materials. Eureka se diseñó para conectar la cultura con los resultados del negocio, dando a cada persona voz sobre cómo aplicar las herramientas de IA a retos reales de trabajo. Tuvo una recepción ejecutiva positiva.
+en: An employee innovation platform concept pitched to HR leadership at a Fortune 500 manufacturer. Eureka was designed to connect culture to business outcomes by giving every employee a voice in how AI tools are applied to real work challenges. Received positive executive reception.
+es: Un concepto de plataforma de innovación para colaboradores, presentado al liderazgo de Recursos Humanos de una empresa manufacturera Fortune 500. Eureka se diseñó para conectar la cultura con los resultados del negocio, dando a cada persona voz sobre cómo aplicar las herramientas de IA a retos reales de trabajo. Tuvo una recepción ejecutiva positiva.
 
 en: Concept
 es: Concepto
@@ -635,9 +635,6 @@ es: Tres hilos atraviesan cada puesto que he tenido.
 en: Enablement
 es: Habilitación
 
-en: I build adoption engines that move past compliance into actual capability. At Applied Materials, that meant a Copilot program reaching 13,000+ seats across 70+ geographies, a 200-person Champions network running open office hours, FAQs, SOPs, and AI gamification, and the Enablement Flywheel methodology that holds it all together.
-es: Construyo motores de adopción que van más allá del cumplimiento y llegan a la capacidad real. En Applied Materials, eso significó un programa de Copilot con más de 13,000 licencias en más de 70 geografías, una red de 200 Champions con horarios de consulta abiertos, preguntas frecuentes, procedimientos y gamificación de IA, y la metodología Enablement Flywheel que lo sostiene todo.
-
 en: Community
 es: Comunidad
 
@@ -699,14 +696,14 @@ en: Work With Me
 es: Trabajemos juntos
 
 # ---------------------------------------------------------------- Case study: Copilot Enablement at Scale
-en: How a 200-person Champions network and the Enablement Flywheel methodology drove 94% sustained Copilot adoption across 13,000+ seats at Applied Materials.
-es: Cómo una red de 200 Champions y la metodología Enablement Flywheel llevaron la adopción de Copilot a un 94% sostenido en más de 13,000 licencias en Applied Materials.
+en: How a 200-person Champions network and the Enablement Flywheel methodology drove 94% sustained Copilot adoption across 13,000+ seats at a Fortune 500 manufacturer.
+es: Cómo una red de 200 Champions y la metodología Enablement Flywheel llevaron la adopción de Copilot a un 94% sostenido en más de 13,000 licencias en una empresa manufacturera Fortune 500.
 
 en: Copilot Enablement at Scale | Ale Tamez
 es: Habilitación de Copilot a escala | Ale Tamez
 
-en: Copilot Enablement at Scale: 94% Sustained Adoption at Applied Materials | Ale Tamez
-es: Habilitación de Copilot a escala: 94% de adopción sostenida en Applied Materials | Ale Tamez
+en: Copilot Enablement at Scale: 94% Sustained Adoption at a Fortune 500 Manufacturer | Ale Tamez
+es: Habilitación de Copilot a escala: 94% de adopción sostenida en una empresa manufacturera Fortune 500 | Ale Tamez
 
 en: &larr; Back to Projects
 es: &larr; Volver a Proyectos
@@ -714,17 +711,14 @@ es: &larr; Volver a Proyectos
 en: Case Study &middot; Flagship Project
 es: Caso de estudio &middot; Proyecto insignia
 
-en: How a 200-person Champions network and a four-phase enablement methodology took Microsoft Copilot from a licensed tool to daily habit across 13,000+ seats at Applied Materials.
-es: Cómo una red de 200 Champions y una metodología de habilitación de cuatro fases convirtieron a Microsoft Copilot de una licencia más en un hábito diario en más de 13,000 licencias en Applied Materials.
-
-en: <span><strong>Organization:</strong> Applied Materials</span> <span><strong>Role:</strong> AI Enablement &amp; Change Management Lead</span> <span><strong>Focus:</strong> GenAI Adoption, Training Design, Champions Networks</span>
-es: <span><strong>Organización:</strong> Applied Materials</span> <span><strong>Rol:</strong> Líder de Habilitación en IA y Gestión del Cambio</span> <span><strong>Enfoque:</strong> Adopción de IA Generativa, Diseño de Capacitación, Redes de Champions</span>
+en: <span><strong>Organization:</strong> Fortune 500 manufacturer</span> <span><strong>Role:</strong> AI Enablement &amp; Change Management Lead</span> <span><strong>Focus:</strong> GenAI Adoption, Training Design, Champions Networks</span>
+es: <span><strong>Organización:</strong> Empresa manufacturera Fortune 500</span> <span><strong>Rol:</strong> Líder de Habilitación en IA y Gestión del Cambio</span> <span><strong>Enfoque:</strong> Adopción de IA Generativa, Diseño de Capacitación, Redes de Champions</span>
 
 en: The Challenge
 es: El reto
 
-en: Rolling out an enterprise AI license is easy. Getting thousands of people to actually change how they work is not. Applied Materials needed Copilot adoption that held up past the launch-week spike, at a scale where no single training session, email, or executive mandate could reach everyone who needed it.
-es: Lanzar una licencia empresarial de IA es fácil. Lograr que miles de personas realmente cambien su forma de trabajar, no. Applied Materials necesitaba una adopción de Copilot que se mantuviera más allá del pico de la semana de lanzamiento, a una escala donde ninguna capacitación, correo o mandato ejecutivo por sí solo podía llegar a todas las personas que lo necesitaban.
+en: Rolling out an enterprise AI license is easy. Getting thousands of people to actually change how they work is not. The organization needed Copilot adoption that held up past the launch-week spike, at a scale where no single training session, email, or executive mandate could reach everyone who needed it.
+es: Lanzar una licencia empresarial de IA es fácil. Lograr que miles de personas realmente cambien su forma de trabajar, no. La organización necesitaba una adopción de Copilot que se mantuviera más allá del pico de la semana de lanzamiento, a una escala donde ninguna capacitación, correo o mandato ejecutivo por sí solo podía llegar a todas las personas que lo necesitaban.
 
 en: The risk with a rollout this size isn't that people won't click "activate." It's that activation gets mistaken for adoption. Without a deliberate strategy, a license this powerful becomes just another tab people open once and forget, and the org ends up with an impressive activation number and no actual behavior change underneath it.
 es: El riesgo en un lanzamiento de este tamaño no es que la gente no haga clic en "activar." Es confundir la activación con la adopción. Sin una estrategia intencional, una licencia tan poderosa se vuelve solo otra pestaña que se abre una vez y se olvida, y la organización termina con un número de activación impresionante y ningún cambio real de comportamiento detrás.
@@ -1789,8 +1783,8 @@ en: That's what the Enablement Flywheel is built to solve. Access first: get the
 es: Eso es lo que el Enablement Flywheel está diseñado para resolver. Primero, Acceso: poner las herramientas en las manos de la gente, con un porqué claro y reglas claras. Después, Adopción: llegar a las personas en su flujo de trabajo, no en una presentación genérica de capacitación, y medir el cambio de comportamiento, no los inicios de sesión. Luego, Dominio: desarrollar la habilidad de iterar en lugar de esperar una respuesta perfecta a la primera. A partir de ahí, Nuevas formas de trabajar: rediseñar el trabajo mismo alrededor de lo que las personas y la IA hacen mejor. Y finalmente, Reingeniería del negocio: repensar cómo el negocio crea valor, no solo qué tan rápido funciona.
 
 # ---------------------------------------------------------------- Case study: five stages
-en: How a 200-person Champions network and a five-stage enablement methodology took Microsoft Copilot from a licensed tool to daily habit across 13,000+ seats at Applied Materials.
-es: Cómo una red de 200 Champions y una metodología de habilitación de cinco etapas convirtieron a Microsoft Copilot de una licencia más en un hábito diario en más de 13,000 licencias en Applied Materials.
+en: How a 200-person Champions network and a five-stage enablement methodology took Microsoft Copilot from a licensed tool to daily habit across 13,000+ seats at a Fortune 500 manufacturer.
+es: Cómo una red de 200 Champions y una metodología de habilitación de cinco etapas convirtieron a Microsoft Copilot de una licencia más en un hábito diario en más de 13,000 licencias en una empresa manufacturera Fortune 500.
 
 en: Rather than a single training push, the rollout ran on a five-stage methodology designed to build momentum instead of spending it in one launch event. Each stage makes the next one possible, and the momentum from the later stages feeds back into the first.
 es: En lugar de una sola ola de capacitación, el lanzamiento funcionó con una metodología de cinco etapas diseñada para generar impulso, en vez de gastarlo todo en un solo evento de lanzamiento. Cada etapa hace posible la siguiente, y el impulso de las últimas regresa a alimentar la primera.
@@ -1939,8 +1933,8 @@ en: Run the numbers &rarr;
 es: Hacer las cuentas &rarr;
 
 # ---- Case study: The 10-Day AI Bootcamp ----
-en: How a 10-day, 15-minutes-a-day email bootcamp at Applied Materials spread by word of mouth to 48 people, starting with the obvious first steps everyone skips: setting up instructions and personalizing AI to you.
-es: Cómo un bootcamp por correo de 10 días y 15 minutos al día en Applied Materials llegó a 48 personas de boca en boca, empezando por los primeros pasos obvios que todos se saltan: configurar instrucciones y personalizar la IA para ti.
+en: How a 10-day, 15-minutes-a-day email bootcamp at a Fortune 500 manufacturer spread by word of mouth to 48 people, starting with the obvious first steps everyone skips: setting up instructions and personalizing AI to you.
+es: Cómo un bootcamp por correo de 10 días y 15 minutos al día en una empresa manufacturera Fortune 500 llegó a 48 personas de boca en boca, empezando por los primeros pasos obvios que todos se saltan: configurar instrucciones y personalizar la IA para ti.
 
 en: The 10-Day AI Bootcamp | Ale Tamez
 es: El Bootcamp de IA de 10 días | Ale Tamez
@@ -1954,11 +1948,11 @@ es: <span class="section-label">Caso de estudio &middot; Habilitación en IA</sp
 en: The 10-Day AI Bootcamp
 es: El Bootcamp de IA de 10 días
 
-en: How one short email a day took people from "I opened Copilot once" to treating AI like a teammate, and spread across Applied Materials by word of mouth.
-es: Cómo un correo corto al día llevó a las personas de "abrí Copilot una vez" a tratar a la IA como parte del equipo, y se extendió por Applied Materials de boca en boca.
+en: How one short email a day took people from "I opened Copilot once" to treating AI like a teammate, and spread across the company by word of mouth.
+es: Cómo un correo corto al día llevó a las personas de "abrí Copilot una vez" a tratar a la IA como parte del equipo, y se extendió por la empresa de boca en boca.
 
-en: <span><strong>Organization:</strong> Applied Materials</span> <span><strong>Role:</strong> Designer, Writer &amp; Facilitator</span> <span><strong>Focus:</strong> Habit Design, GenAI Proficiency, Microsoft Copilot</span>
-es: <span><strong>Organización:</strong> Applied Materials</span> <span><strong>Rol:</strong> Diseñadora, Autora y Facilitadora</span> <span><strong>Enfoque:</strong> Diseño de Hábitos, Dominio de IA Generativa, Microsoft Copilot</span>
+en: <span><strong>Organization:</strong> Fortune 500 manufacturer</span> <span><strong>Role:</strong> Designer, Writer &amp; Facilitator</span> <span><strong>Focus:</strong> Habit Design, GenAI Proficiency, Microsoft Copilot</span>
+es: <span><strong>Organización:</strong> Empresa manufacturera Fortune 500</span> <span><strong>Rol:</strong> Diseñadora, Autora y Facilitadora</span> <span><strong>Enfoque:</strong> Diseño de Hábitos, Dominio de IA Generativa, Microsoft Copilot</span>
 
 en: Organic Sign-Ups
 es: Inscripciones orgánicas
@@ -2107,8 +2101,8 @@ es: <a href="case-studies/ai-bootcamp.html" class="read-more" style="margin-top:
 en: <span class="status-badge badge-active">Case Study</span>
 es: <span class="status-badge badge-active">Caso de estudio</span>
 
-en: A 10-day, 15-minutes-a-day email bootcamp that took people at Applied Materials from "I opened Copilot once" to treating AI like a teammate. It starts with the obvious steps everyone skips, like setting up instructions and personalizing the tool to you, then adds one new habit a day. No mandate, no training calendar: people signed up because their coworkers told them to.
-es: Un bootcamp por correo de 10 días y 15 minutos al día que llevó a la gente de Applied Materials de "abrí Copilot una vez" a tratar a la IA como parte del equipo. Empieza con los pasos obvios que todos se saltan, como configurar instrucciones y personalizar la herramienta para ti, y luego suma un hábito nuevo cada día. Sin obligación ni calendario de capacitación: la gente se inscribió porque sus compañeros se lo recomendaron.
+en: A 10-day, 15-minutes-a-day email bootcamp that took people at a Fortune 500 manufacturer from "I opened Copilot once" to treating AI like a teammate. It starts with the obvious steps everyone skips, like setting up instructions and personalizing the tool to you, then adds one new habit a day. No mandate, no training calendar: people signed up because their coworkers told them to.
+es: Un bootcamp por correo de 10 días y 15 minutos al día que llevó a la gente de una empresa manufacturera Fortune 500 de "abrí Copilot una vez" a tratar a la IA como parte del equipo. Empieza con los pasos obvios que todos se saltan, como configurar instrucciones y personalizar la herramienta para ti, y luego suma un hábito nuevo cada día. Sin obligación ni calendario de capacitación: la gente se inscribió porque sus compañeros se lo recomendaron.
 
 en: Sign-Ups
 es: Inscripciones
@@ -2262,8 +2256,8 @@ es: <span class="section-label">En el camino</span>
 en: Work, Speaking and Community
 es: Trabajo, charlas y comunidad
 
-en: I help people move from using AI because they were told to, to using it because it truly helps. At Applied Materials, that meant leading Copilot enablement and a Champions network where colleagues learn from each other.
-es: Ayudo a las personas a pasar de usar la IA porque se los pidieron a usarla porque de verdad les ayuda. En Applied Materials, eso significó liderar la adopción de Copilot y una red de Champions donde los colegas aprenden unos de otros.
+en: I help people move from using AI because they were told to, to using it because it truly helps. At enterprise scale, that has meant leading Copilot enablement across 13,000+ seats and building a Champions network where colleagues learn from each other.
+es: Ayudo a las personas a pasar de usar la IA porque se los pidieron a usarla porque de verdad les ayuda. A escala empresarial, eso ha significado liderar la adopción de Copilot en más de 13,000 licencias y construir una red de Champions donde los colegas aprenden unos de otros.
 
 en: Whether it's a business, a methodology, or a movement, I default to building. La Clave AI is the next chapter, an effort to bring AI education to Spanish speakers in their own language.
 es: Ya sea un negocio, una metodología o un movimiento, mi instinto es construir. La Clave AI es el siguiente capítulo: un esfuerzo por llevar educación en IA a los hispanohablantes en su propio idioma.
@@ -2370,9 +2364,6 @@ es: <span class="mono">Avistamiento 01</span>
 
 en: Teaches the herd
 es: Enseña a la manada
-
-en: Leads GenAI enablement at Applied Materials and builds the Champions Network that teaches it forward.
-es: Lidera la adopción de IA generativa en Applied Materials y construye la red de Champions que comparte lo aprendido.
 
 en: <span class="mono">Sighting 02</span>
 es: <span class="mono">Avistamiento 02</span>
@@ -3011,3 +3002,253 @@ es: Es un honor y un privilegio estar frente a personas que te regalan su tiempo
 
 en: Before the year ends, take an hour with the mirror. What does it say about who you are?
 es: Antes de que termine el año, tómate una hora frente al espejo. ¿Qué dice sobre quién eres?
+
+# ---------------------------------------------------------------- Home: consultant positioning (Dec 2026)
+en: Alejandra Tamez | AI Strategy & Organizational Change Consultant
+es: Alejandra Tamez | Consultora en Estrategia de IA y Cambio Organizacional
+
+en: Alejandra Tamez | AI Strategy &amp; Organizational Change Consultant
+es: Alejandra Tamez | Consultora en Estrategia de IA y Cambio Organizacional
+
+en: I help business leaders translate AI capabilities into business strategy, redesigned work, and measurable outcomes. AI strategy and organizational change consulting from Austin, Texas.
+es: Ayudo a líderes de negocio a convertir las capacidades de la IA en estrategia de negocio, trabajo rediseñado y resultados medibles. Consultoría en estrategia de IA y cambio organizacional desde Austin, Texas.
+
+en: <a href="#services">Services</a>
+es: <a href="#services">Servicios</a>
+
+en: <a href="#approach">Approach</a>
+es: <a href="#approach">Método</a>
+
+en: <a href="#proof">Case studies</a>
+es: <a href="#proof">Casos de éxito</a>
+
+en: <a href="blog/">Writing</a>
+es: <a href="blog/">Escritos</a>
+
+en: <a href="#contact" class="nav-cta">Book a call</a>
+es: <a href="#contact" class="nav-cta">Agenda una llamada</a>
+
+en: AI strategy &amp; organizational change consultant &middot; Austin, Texas
+es: Consultora en estrategia de IA y cambio organizacional &middot; Austin, Texas
+
+en: Turn AI into <span class="shine">results</span>, not just licenses.
+es: Convierte la IA en <span class="shine">resultados</span>, no solo en licencias.
+
+en: I help business leaders translate AI capabilities into business strategy, redesigned work, and measurable outcomes.
+es: Ayudo a líderes de negocio a convertir las capacidades de la IA en estrategia de negocio, trabajo rediseñado y resultados medibles.
+
+en: <span class="dot" aria-hidden="true"></span>94% sustained AI adoption across 13,000+ enterprise seats.
+es: <span class="dot" aria-hidden="true"></span>94% de adopción sostenida de IA en más de 13,000 licencias empresariales.
+
+en: <a class="btn primary" href="https://calendly.com/alejandratamez" target="_blank" rel="noopener" onclick="if (window.Calendly) { Calendly.initPopupWidget({url: 'https://calendly.com/alejandratamez'}); return false; }">Book a strategy call <span aria-hidden="true">&rarr;</span></a> <a class="btn ghost" href="#approach">See how I work</a>
+es: <a class="btn primary" href="https://calendly.com/alejandratamez" target="_blank" rel="noopener" onclick="if (window.Calendly) { Calendly.initPopupWidget({url: 'https://calendly.com/alejandratamez'}); return false; }">Agenda una llamada estratégica <span aria-hidden="true">&rarr;</span></a> <a class="btn ghost" href="#approach">Mira cómo trabajo</a>
+
+en: <span class="stamp" aria-hidden="true">94%<br>sustained<br>adoption</span>
+es: <span class="stamp" aria-hidden="true">94%<br>adopción<br>sostenida</span>
+
+en: Alejandra (Ale) Tamez de la Garza
+es: =
+
+en: Results at a glance
+es: Resultados de un vistazo
+
+en: <strong>94%</strong><span>sustained AI adoption</span>
+es: <strong>94%</strong><span>de adopción sostenida de IA</span>
+
+en: <strong>13,000+</strong><span>enterprise seats enabled</span>
+es: <strong>13,000+</strong><span>licencias empresariales habilitadas</span>
+
+en: <strong>~200</strong><span>AI champions trained and leading</span>
+es: <strong>~200</strong><span>champions de IA capacitados y liderando</span>
+
+en: <strong>80+</strong><span>training sessions delivered</span>
+es: <strong>80+</strong><span>sesiones de capacitación impartidas</span>
+
+en: <span class="mono">The problem I solve</span>
+es: <span class="mono">El problema que resuelvo</span>
+
+en: Most organizations bought AI. Few changed how work gets done.
+es: La mayoría de las organizaciones compraron IA. Pocas cambiaron su forma de trabajar.
+
+en: Turning on a license is not the same as building a habit. That gap between <strong>activated</strong> and <strong>habitual</strong> is where the return on AI quietly disappears.
+es: Activar una licencia no es lo mismo que crear un hábito. En esa brecha entre <strong>activado</strong> y <strong>habitual</strong> es donde el retorno de la IA desaparece en silencio.
+
+en: <span class="mono">Symptom 01</span>
+es: <span class="mono">Síntoma 01</span>
+
+en: Everyone has it. Few use it.
+es: Todos la tienen. Pocos la usan.
+
+en: Launch week looked great. Three months later, AI is a tab people opened once and forgot.
+es: La semana de lanzamiento se veía increíble. Tres meses después, la IA es una pestaña que la gente abrió una vez y olvidó.
+
+en: <span class="mono">Symptom 02</span>
+es: <span class="mono">Síntoma 02</span>
+
+en: Forty ideas, no priorities.
+es: Cuarenta ideas, cero prioridades.
+
+en: Every team has an AI wish list. Nobody has agreed which five use cases are worth doing first.
+es: Cada equipo tiene su lista de deseos de IA. Nadie ha acordado cuáles son los cinco casos de uso que vale la pena hacer primero.
+
+en: <span class="mono">Symptom 03</span>
+es: <span class="mono">Síntoma 03</span>
+
+en: Great dashboards, no ROI story.
+es: Grandes dashboards, ninguna historia de retorno.
+
+en: Usage is up, but no one can tell the CFO what the business actually got for the spend.
+es: El uso va en aumento, pero nadie puede decirle al director financiero qué obtuvo realmente el negocio por la inversión.
+
+en: <span class="mono">How I do it</span>
+es: <span class="mono">Cómo lo hago</span>
+
+en: A five-stage method that builds momentum instead of spending it in one launch event. Each stage makes the next one possible, so adoption keeps compounding after the kickoff is over.
+es: Un método de cinco etapas que genera impulso en lugar de gastarlo en un solo evento de lanzamiento. Cada etapa hace posible la siguiente, así que la adopción sigue creciendo mucho después del arranque.
+
+en: The right tools, policies, and guardrails, so people can start safely.
+es: Las herramientas, políticas y límites correctos, para que la gente empiece con seguridad.
+
+en: Champions, communication, and quick wins that turn trying into using.
+es: Champions, comunicación y victorias rápidas que convierten el probar en usar.
+
+en: Role-based skills that turn using into using well.
+es: Habilidades por rol que convierten el usar en usar bien.
+
+en: Redesigned workflows, so AI changes how work gets done, not just how fast.
+es: Flujos de trabajo rediseñados, para que la IA cambie cómo se trabaja, no solo qué tan rápido.
+
+en: Measurable outcomes that feed the next round of investment.
+es: Resultados medibles que alimentan la siguiente ronda de inversión.
+
+en: Grounded in Prosci ADKAR change management, because technology changes fast but people change at human speed. <a href="tools/flywheel-readiness.html">Check where your organization stands &rarr;</a>
+es: Basado en la gestión del cambio Prosci ADKAR, porque la tecnología cambia rápido, pero las personas cambian a velocidad humana. <a href="tools/flywheel-readiness.html">Descubre dónde está tu organización &rarr;</a>
+
+en: <span class="mono">Ways to work together</span>
+es: <span class="mono">Formas de trabajar juntos</span>
+
+en: Strategy, redesigned work, measurable outcomes.
+es: Estrategia, trabajo rediseñado, resultados medibles.
+
+en: <span class="mono">01 &middot; Business strategy</span>
+es: <span class="mono">01 &middot; Estrategia de negocio</span>
+
+en: AI Strategy Sprint
+es: Sprint de Estrategia de IA
+
+en: "Where should AI actually go to work in our business?"
+es: "¿Dónde debería trabajar realmente la IA en nuestro negocio?"
+
+en: Leadership alignment on goals and risks
+es: Alineación del liderazgo sobre metas y riesgos
+
+en: A prioritized AI use case portfolio
+es: Un portafolio priorizado de casos de uso de IA
+
+en: A practical roadmap with owners and milestones
+es: Una hoja de ruta práctica con responsables y metas
+
+en: You leave with a plan your leaders agree on.
+es: Te llevas un plan con el que tu liderazgo está de acuerdo.
+
+en: <span class="mono">02 &middot; Redesigned work</span>
+es: <span class="mono">02 &middot; Trabajo rediseñado</span>
+
+en: Adoption &amp; Work Redesign
+es: Adopción y Rediseño del Trabajo
+
+en: "We rolled it out. Why isn't anyone's work different?"
+es: "Ya la lanzamos. ¿Por qué el trabajo de nadie es diferente?"
+
+en: A Champions network that teaches it forward
+es: Una red de Champions que comparte lo aprendido
+
+en: Role-based enablement and habit design
+es: Habilitación por rol y diseño de hábitos
+
+en: Workflows redesigned around people and AI together
+es: Flujos de trabajo rediseñados para personas e IA juntas
+
+en: AI becomes part of how your teams work every day.
+es: La IA se vuelve parte de cómo trabajan tus equipos todos los días.
+
+en: <span class="mono">03 &middot; Measurable outcomes</span>
+es: <span class="mono">03 &middot; Resultados medibles</span>
+
+en: AI Value Measurement
+es: Medición del Valor de la IA
+
+en: "What did we actually get for this investment?"
+es: "¿Qué obtuvimos realmente por esta inversión?"
+
+en: Adoption and proficiency baselines
+es: Líneas base de adopción y dominio
+
+en: A value model that links usage to business results
+es: Un modelo de valor que conecta el uso con los resultados del negocio
+
+en: An executive scorecard you can take to the board
+es: Un tablero ejecutivo que puedes presentar al consejo
+
+en: You can prove the return and know where to invest next.
+es: Puedes demostrar el retorno y saber dónde invertir después.
+
+en: <strong>Also available:</strong> keynotes and leadership workshops on AI, change, and the human side of transformation, in English or Spanish. Recent stages include Forrester and Capital Factory.
+es: <strong>También disponible:</strong> conferencias y talleres para líderes sobre IA, cambio y el lado humano de la transformación, en inglés o en español. Escenarios recientes incluyen Forrester y Capital Factory.
+
+en: <span class="mono">Proof, not promises</span>
+es: <span class="mono">Pruebas, no promesas</span>
+
+en: Case studies &amp; tools
+es: Casos de éxito y herramientas
+
+en: <a href="projects.html" class="see-all">See all projects &rarr;</a>
+es: <a href="projects.html" class="see-all">Ver todos los proyectos &rarr;</a>
+
+en: <a href="case-studies/copilot-enablement-at-scale.html"> <span class="mono">Case study</span>
+es: <a href="case-studies/copilot-enablement-at-scale.html"> <span class="mono">Caso de éxito</span>
+
+en: How a ~200-person Champions network and the Enablement Flywheel took a Fortune 500 manufacturer to 94% sustained adoption across 13,000+ seats.
+es: Cómo una red de ~200 Champions y el Enablement Flywheel llevaron a una empresa manufacturera Fortune 500 a un 94% de adopción sostenida en más de 13,000 licencias.
+
+en: <span class="read-more">Read the case study &rarr;</span> </a> <a href="case-studies/ai-bootcamp.html"> <span class="mono">Case study</span>
+es: <span class="read-more">Lee el caso de éxito &rarr;</span> </a> <a href="case-studies/ai-bootcamp.html"> <span class="mono">Caso de éxito</span>
+
+en: Fifteen minutes a day, one new habit at a time. It spread by word of mouth, with no mandate and no training calendar.
+es: Quince minutos al día, un hábito nuevo a la vez. Se extendió de boca en boca, sin obligación y sin calendario de capacitación.
+
+en: <span class="read-more">Read the case study &rarr;</span> </a> <a href="tools/"> <span class="mono">Free toolkit</span>
+es: <span class="read-more">Lee el caso de éxito &rarr;</span> </a> <a href="tools/"> <span class="mono">Herramientas gratis</span>
+
+en: Frameworks you can click
+es: Marcos de trabajo en los que puedes hacer clic
+
+en: Try my methods yourself: the Flywheel Check, Use Case Prioritizer, AI Value Calculator, and Prompt Builder.
+es: Prueba mis métodos: el Diagnóstico del Flywheel, el Priorizador de Casos de Uso, la Calculadora de Valor de IA y el Constructor de Prompts.
+
+en: <span class="read-more">Open the toolkit &rarr;</span> </a>
+es: <span class="read-more">Abre las herramientas &rarr;</span> </a>
+
+en: <span class="mono">Soul Wired &middot; the writing</span>
+es: <span class="mono">Soul Wired &middot; los escritos</span>
+
+en: Where AI, human behavior, and business performance meet
+es: Donde se encuentran la IA, el comportamiento humano y el desempeño del negocio
+
+en: I'm an organizational strategist exploring the intersection of artificial intelligence, human behavior, and business performance. This is where I think out loud.
+es: Soy una estratega organizacional que explora la intersección entre la inteligencia artificial, el comportamiento humano y el desempeño del negocio. Aquí es donde pienso en voz alta.
+
+en: I help people and organizations discover what they are capable of becoming, and equip them to act on that potential while preserving what makes us <em>human</em>.
+es: Ayudo a personas y organizaciones a descubrir en qué son capaces de convertirse, y les doy las herramientas para actuar sobre ese potencial sin perder lo que nos hace <em>humanos</em>.
+
+en: Why I do this work
+es: Por qué hago este trabajo
+
+en: Let's talk about your AI strategy
+es: Hablemos de tu estrategia de IA
+
+en: Tell me where you are: just licensed, stuck after launch, or ready to prove the value. A 30-minute call is enough to find your next move. Speaking invitations are welcome too.
+es: Cuéntame en qué punto están: apenas tienen las licencias, el lanzamiento se estancó o ya quieren demostrar el valor. Una llamada de 30 minutos basta para encontrar tu siguiente paso. Las invitaciones a conferencias también son bienvenidas.
+
+en: <a class="btn primary" href="https://calendly.com/alejandratamez" target="_blank" rel="noopener" onclick="if (window.Calendly) { Calendly.initPopupWidget({url: 'https://calendly.com/alejandratamez'}); return false; }">Book a strategy call</a> <a class="btn ghost" href="mailto:hola@alejandratamez.com">Email me</a> <a class="btn ghost" href="https://www.linkedin.com/in/alejandra-tamez-delagarza/" target="_blank" rel="noopener">LinkedIn</a>
+es: <a class="btn primary" href="https://calendly.com/alejandratamez" target="_blank" rel="noopener" onclick="if (window.Calendly) { Calendly.initPopupWidget({url: 'https://calendly.com/alejandratamez'}); return false; }">Agenda una llamada estratégica</a> <a class="btn ghost" href="mailto:hola@alejandratamez.com">Escríbeme</a> <a class="btn ghost" href="https://www.linkedin.com/in/alejandra-tamez-delagarza/" target="_blank" rel="noopener">LinkedIn</a>
