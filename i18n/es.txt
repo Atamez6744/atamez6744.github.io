@@ -3331,3 +3331,6 @@ es: Te deseo, estés donde estés, un 2027 precioso, lleno de aventura, crecimie
 
 en: Ale smiling in a selfie on a grassy cliff above a small sandy cove, with a long wave breaking in the ocean behind her.
 es: Ale sonriendo en una selfie sobre un acantilado con pasto, arriba de una pequeña caleta de arena, con una ola larga rompiendo en el mar detrás de ella.
+
+en: Chasing awe.
+es: En busca del asombro.
