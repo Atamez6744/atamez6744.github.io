@@ -3390,24 +3390,8 @@ es: <strong>No te apresures a recomendarme algo. Ayúdame a descubrir lo que de 
 en: Start by briefly explaining your approach, then ask me about my current situation, what's prompting this decision, and how I want my everyday life to feel.
 es: Empieza explicando brevemente tu enfoque y luego pregúntame cuál es mi situación actual, qué me está llevando a tomar esta decisión y cómo quiero que se sienta mi día a día.
 
-# ---------------------------------------------------------------- About: Career Compass rewrite (Dec 2026)
-en: Organizational strategist helping leaders rethink how their organizations work in the age of AI. Who I am, how I work, and what I care about.
-es: Estratega organizacional que ayuda a líderes a repensar cómo trabajan sus organizaciones en la era de la IA. Quién soy, cómo trabajo y lo que me importa.
-
 en: About | Ale Tamez
 es: Sobre mí | Ale Tamez
-
-en: As an organizational strategist, I help leaders rethink how their organizations work in the age of artificial intelligence. My goal is simple to say and hard to do: use technology to expand what people can do, improve business results, and make room for more meaningful work. AI is not the transformation. People are. The technology only matters once someone uses it to work differently.
-es: Soy estratega organizacional y ayudo a líderes a repensar cómo trabajan sus organizaciones en la era de la inteligencia artificial. Mi meta es fácil de decir y difícil de lograr: usar la tecnología para ampliar lo que las personas pueden hacer, mejorar los resultados del negocio y abrir espacio para un trabajo con más sentido. La IA no es la transformación. Las personas lo son. La tecnología solo importa cuando alguien la usa para trabajar de otra manera.
-
-en: Here is what my work looks like when it's going well. I start by discovering, digging into a hard problem until I understand it differently than I did on day one. I connect what I find across psychology, technology, business, and human behavior, then design the strategy or framework that fits. I write and speak about what I learn, because clarity travels further than any slide deck. And I stay close enough to the work to help people use it, see their own potential, and own the result. That is how I led AI adoption across 13,000+ enterprise seats, and it is what I now bring to organizations as an independent consultant.
-es: Así se ve mi trabajo cuando va bien. Empiezo por descubrir: me meto a fondo en un problema difícil hasta entenderlo de una forma distinta a la del primer día. Conecto lo que encuentro entre la psicología, la tecnología, los negocios y el comportamiento humano, y luego diseño la estrategia o el marco de trabajo que encaja. Escribo y hablo sobre lo que aprendo, porque la claridad llega más lejos que cualquier presentación. Y me mantengo lo bastante cerca del trabajo para ayudar a las personas a usarlo, a ver su propio potencial y a hacerse dueñas del resultado. Así lideré la adopción de IA en más de 13,000 licencias empresariales, y es lo que hoy llevo a las organizaciones como consultora independiente.
-
-en: I do my best work with leaders who trust me with outcomes, give their teams room to experiment and improve, and treat values as part of the strategy instead of a poster on the wall. If you need someone to run a training calendar, I'm probably not your person. If you want a partner to help your people and your business become what they are capable of becoming, I'd love to hear what you're working on.
-es: Hago mi mejor trabajo con líderes que me confían los resultados, dan a sus equipos espacio para experimentar y mejorar, y tratan los valores como parte de la estrategia y no como un póster en la pared. Si buscas a alguien que administre un calendario de capacitaciones, probablemente no soy la persona indicada. Si quieres una aliada que ayude a tu gente y a tu negocio a convertirse en lo que son capaces de ser, me encantaría saber en qué estás trabajando.
-
-en: Beyond the work, I'm an ENFP who leads with my heart and my values. I was born in Mexico, Monterrey is still my family's home base, and I live and work in English and Spanish. That is why bringing AI education to Spanish speakers in their own language matters so much to me. I'm a woman of faith, and I carry my mother's words with me: <em>"El que no vive para servir, no sirve para vivir."</em> Whoever does not live to serve is not fit to live. You'll find me playing piano (with more heart than skill), hosting a weekly Bible study, or protecting my margin, because margin is where life happens. And while I might lead the room, my two Shih Tzus, Leo and Santi, remain the undisputed CEOs of my home.
-es: Más allá del trabajo, soy ENFP y me guío por el corazón y por mis valores. Nací en México, Monterrey sigue siendo el hogar de mi familia, y vivo y trabajo en inglés y en español. Por eso me importa tanto llevar la educación en IA a quienes hablan español, en su propio idioma. Soy una mujer de fe y llevo conmigo las palabras de mi mamá: <em>"El que no vive para servir, no sirve para vivir."</em> Me vas a encontrar tocando el piano (con más corazón que técnica), dirigiendo un estudio bíblico cada semana o cuidando mi margen, porque el margen es donde sucede la vida. Y aunque yo dirija la sala, mis dos Shih Tzus, Leo y Santi, siguen siendo los CEOs indiscutibles de mi casa.
 
 en: Leo and Santi, the real CEOs
 es: Leo y Santi, los verdaderos CEOs
@@ -3417,3 +3401,46 @@ es: Leo y Santi, los verdaderos CEOs
 
 en: <span class="care-tag">People</span> <span class="care-tag">Human agency</span> <span class="care-tag">AI</span> <span class="care-tag">Discovery</span> <span class="care-tag">Writing</span> <span class="care-tag">Faith</span> <span class="care-tag">Service</span> <span class="care-tag">Community</span> <span class="care-tag">Culture</span> <span class="care-tag">Travel</span> <span class="care-tag">Dogs</span>
 es: <span class="care-tag">Personas</span> <span class="care-tag">Agencia humana</span> <span class="care-tag">IA</span> <span class="care-tag">Descubrimiento</span> <span class="care-tag">Escritura</span> <span class="care-tag">Fe</span> <span class="care-tag">Servicio</span> <span class="care-tag">Comunidad</span> <span class="care-tag">Cultura</span> <span class="care-tag">Viajes</span> <span class="care-tag">Perros</span>
+
+# ---------------------------------------------------------------- About: short manifesto (Dec 2026)
+en: Curious, compassionate, and fascinated by human potential. A short manifesto on what I believe and what I care about.
+es: Curiosa, compasiva y fascinada por el potencial humano. Un manifiesto corto sobre lo que creo y lo que me importa.
+
+en: What I Believe
+es: Lo que creo
+
+en: Curiosity got me here. Compassion keeps me here.
+es: La curiosidad me trajo aquí. La compasión me mantiene aquí.
+
+en: <strong>Curiosity is my compass.</strong> I would rather ask a better question than give the fastest answer.
+es: <strong>La curiosidad es mi brújula.</strong> Prefiero hacer una mejor pregunta que dar la respuesta más rápida.
+
+en: <strong>People are the transformation.</strong> Technology only matters in the hands of someone who chooses to use it well.
+es: <strong>Las personas son la transformación.</strong> La tecnología solo importa en manos de alguien que decide usarla bien.
+
+en: <strong>Potential is everywhere.</strong> It grows in the right conditions: trust, room to try, people who believe in you, and a culture where values are part of the strategy.
+es: <strong>El potencial está en todas partes.</strong> Crece en las condiciones correctas: confianza, espacio para intentar, gente que cree en ti y una cultura donde los valores son parte de la estrategia.
+
+en: <strong>Culture is how work really happens.</strong> Culture shapes behavior, behavior shapes results, and a strategy only counts once it is executed.
+es: <strong>La cultura es cómo sucede realmente el trabajo.</strong> La cultura moldea el comportamiento, el comportamiento moldea los resultados, y una estrategia solo cuenta cuando se ejecuta.
+
+en: <strong>Compassion is a strength.</strong> It is how you earn the trust that makes real change possible.
+es: <strong>La compasión es una fortaleza.</strong> Es como te ganas la confianza que hace posible un cambio real.
+
+en: <strong>Connection is my superpower.</strong> Everything else is just logistics.
+es: <strong>La conexión es mi superpoder.</strong> Todo lo demás es pura logística.
+
+en: <strong>The world is too big to see from one place.</strong> Travel keeps me humble, two cultures keep me curious, and two languages let me hear more of the story.
+es: <strong>El mundo es demasiado grande para verlo desde un solo lugar.</strong> Viajar me mantiene humilde, dos culturas me mantienen curiosa y dos idiomas me dejan escuchar más de la historia.
+
+en: <strong>Margin is where life happens.</strong> I protect it like a date with someone I love.
+es: <strong>El margen es donde sucede la vida.</strong> Lo cuido como una cita con alguien que amo.
+
+en: <strong>"El que no vive para servir, no sirve para vivir."</strong> Whoever does not live to serve is not fit to live. My mother's words, and my measure.
+es: <strong>"El que no vive para servir, no sirve para vivir."</strong> Las palabras de mi mamá, y mi medida.
+
+en: "Whatever you do, do it from the heart." <span>Colossians 3:23, my life verse</span>
+es: "Todo lo que hagan, háganlo de corazón." <span>Colosenses 3:23, mi versículo de vida</span>
+
+en: For the record: I'm an ENFP who plays piano with more heart than skill, hosts a weekly Bible study, gets a little obsessed with AI, and asks too many questions at dinner. And while I might lead the room, my two Shih Tzus, Leo and Santi, remain the undisputed CEOs of my home.
+es: Para que conste: soy ENFP, toco el piano con más corazón que técnica, dirijo un estudio bíblico cada semana, me obsesiono un poquito con la IA y hago demasiadas preguntas en la cena. Y aunque yo dirija la sala, mis dos Shih Tzus, Leo y Santi, siguen siendo los CEOs indiscutibles de mi casa.
