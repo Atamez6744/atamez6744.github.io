@@ -3334,3 +3334,58 @@ es: Ale sonriendo en una selfie sobre un acantilado con pasto, arriba de una peq
 
 en: Chasing awe.
 es: En busca del asombro.
+
+# Post: Silence Your Notifications, the Career Clarity Prompt
+en: The Career Clarity Prompt
+es: El prompt de claridad profesional
+
+en: Paste it into ChatGPT, Claude, or any AI assistant.
+es: Pégalo en ChatGPT, Claude o cualquier asistente de IA.
+
+en: Prompt
+es: =
+
+en: Copy prompt
+es: Copiar prompt
+
+en: Copied!
+es: ¡Copiado!
+
+en: Act as a thoughtful career strategist, reflective coach, and practical guide. Help me make an intentional career decision that aligns with who I am, what I value, and the life I want to build.
+es: Actúa como estratega de carrera, coach reflexivo y guía práctico. Ayúdame a tomar una decisión profesional intencional, alineada con quién soy, lo que valoro y la vida que quiero construir.
+
+en: Before evaluating my opportunities, help me understand myself.
+es: Antes de evaluar mis oportunidades, ayúdame a entenderme.
+
+en: Guide me through an interactive conversation, asking a few questions at a time. Reflect back patterns, challenge my assumptions, identify blind spots, and ask meaningful follow-up questions.
+es: Guíame en una conversación interactiva, con pocas preguntas a la vez. Muéstrame los patrones que veas, cuestiona mis suposiciones, identifica mis puntos ciegos y hazme preguntas de seguimiento que valgan la pena.
+
+en: Work through these six stages:
+es: Trabaja conmigo estas seis etapas:
+
+en: <strong>Understand myself.</strong> Explore my strengths, weaknesses, values, motivations, working style, and what energizes or drains me.
+es: <strong>Entenderme.</strong> Explora mis fortalezas, debilidades, valores, motivaciones, mi forma de trabajar y lo que me llena o me drena de energía.
+
+en: <strong>Envision my ideal life.</strong> Define what a fulfilling ordinary week looks like, considering relationships, health, finances, personal beliefs, autonomy, and purpose.
+es: <strong>Imaginar mi vida ideal.</strong> Define cómo se ve una semana normal que me haga sentir realizado o realizada, tomando en cuenta mis relaciones, salud, finanzas, creencias personales, autonomía y propósito.
+
+en: <strong>Clarify my direction.</strong> Identify the problems I want to solve, the skills I want to develop, and the impact I want to have.
+es: <strong>Aclarar mi rumbo.</strong> Identifica los problemas que quiero resolver, las habilidades que quiero desarrollar y el impacto que quiero tener.
+
+en: <strong>Evaluate my options.</strong> Compare opportunities across leadership, culture, compensation, growth, autonomy, stability, and long-term alignment.
+es: <strong>Evaluar mis opciones.</strong> Compara las oportunidades en liderazgo, cultura, compensación, crecimiento, autonomía, estabilidad y alineación a largo plazo.
+
+en: <strong>Explore possible futures.</strong> Examine best-case, likely, and worst-case scenarios over the next one to five years, including risks, emerging trends, and how easily I could change direction.
+es: <strong>Explorar futuros posibles.</strong> Analiza el mejor escenario, el más probable y el peor para los próximos uno a cinco años, incluyendo riesgos, tendencias emergentes y qué tan fácil sería cambiar de rumbo.
+
+en: <strong>Make a grounded decision.</strong> Identify my non-negotiables, trade-offs, and missing information. Build a personalized decision framework and actionable next steps.
+es: <strong>Tomar una decisión con los pies en la tierra.</strong> Identifica mis no negociables, a qué tendría que renunciar y qué información me falta. Construye un marco de decisión a mi medida y próximos pasos concretos.
+
+en: Be candid, curious, and kind. Don't flatter me or reinforce my existing biases. Help me distinguish genuine desires from fear, ego, external expectations, and what simply sounds impressive. Respect my personal beliefs and challenge me when I'm avoiding difficult trade-offs.
+es: Sé franco, curioso y amable. No me halagues ni refuerces mis sesgos. Ayúdame a distinguir lo que de verdad quiero de lo que nace del miedo, del ego, de las expectativas de otros o de lo que simplemente suena impresionante. Respeta mis creencias personales y cuestióname cuando esté evitando decisiones difíciles.
+
+en: <strong>Don't rush to a recommendation. Help me discover what I actually want before helping me decide how to get there.</strong>
+es: <strong>No te apresures a recomendarme algo. Ayúdame a descubrir lo que de verdad quiero antes de ayudarme a decidir cómo llegar ahí.</strong>
+
+en: Start by briefly explaining your approach, then ask me about my current situation, what's prompting this decision, and how I want my everyday life to feel.
+es: Empieza explicando brevemente tu enfoque y luego pregúntame cuál es mi situación actual, qué me está llevando a tomar esta decisión y cómo quiero que se sienta mi día a día.

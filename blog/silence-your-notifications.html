@@ -397,6 +397,20 @@
             .listen-by::before { content: none; }
             .listen-speed { min-width: 3rem; padding: .3rem .5rem; }
         }
+        /* Prompt box with copy button */
+        .article-body .prompt-note { font-size: .95rem; color: var(--fg-muted, var(--text-medium)); margin-bottom: 1rem; }
+        .prompt-box { background: var(--fg-ink-2, #221a4a); border: 2px solid var(--fg-ink-3, #2d2460); border-radius: 14px; margin: 0 0 2rem; overflow: hidden; }
+        .prompt-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .7rem 1rem .7rem 1.25rem; border-bottom: 2px solid var(--fg-ink-3, #2d2460); }
+        .prompt-label { font-family: var(--fg-mono, monospace); font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--fg-teal, #2ee6d0); }
+        .prompt-copy { cursor: pointer; font-family: var(--fg-mono, monospace); font-size: .78rem; font-weight: 700; padding: .45rem .9rem; border-radius: 50px; border: 0; background: var(--fg-marigold, #ffc53d); color: var(--fg-ink, #14102e); box-shadow: 3px 3px 0 var(--fg-magenta, #ff4fa3); transition: transform .15s, box-shadow .15s; }
+        .prompt-copy:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--fg-magenta, #ff4fa3); }
+        .prompt-copy.is-done { background: var(--fg-teal, #2ee6d0); }
+        .prompt-text { padding: 1.1rem 1.25rem .4rem; }
+        .article-body .prompt-text p, .article-body .prompt-text li { font-size: .95rem; line-height: 1.7; margin-bottom: .9rem; }
+        .article-body .prompt-text ol { padding-left: 1.25rem; margin: 0 0 .9rem; }
+        .article-body .prompt-text li { margin-bottom: .55rem; }
+        .article-body .prompt-text li::marker { color: var(--fg-magenta, var(--terracotta)); font-weight: 700; }
+        .article-body .prompt-text strong { color: var(--fg-paper, inherit); }
         @media (prefers-reduced-motion: reduce) { .listen-play { transition: none; } }
         /* Drop cap as a span, so the apostrophe in "I'm" stays normal size */
         html body .article-body p:first-of-type::first-letter { float: none; font: inherit; color: inherit; margin: 0; line-height: inherit; }
@@ -519,7 +533,33 @@
 
             <p>Wishing you, wherever you are, a lovely 2027 full of adventure, growth, health, and laughter.</p>
 
-            <!-- TODO(Ale): the AI reflection prompt promised above goes here, under an h2. -->
+            <h2>The Career Clarity Prompt</h2>
+
+            <p class="prompt-note">Paste it into ChatGPT, Claude, or any AI assistant.</p>
+
+            <div class="prompt-box">
+                <div class="prompt-head">
+                    <span class="prompt-label">Prompt</span>
+                    <button type="button" class="prompt-copy" id="prompt-copy"><span id="prompt-copy-idle">Copy prompt</span><span id="prompt-copy-done" hidden>Copied!</span></button>
+                </div>
+                <div class="prompt-text" id="prompt-text">
+                    <p>Act as a thoughtful career strategist, reflective coach, and practical guide. Help me make an intentional career decision that aligns with who I am, what I value, and the life I want to build.</p>
+                    <p>Before evaluating my opportunities, help me understand myself.</p>
+                    <p>Guide me through an interactive conversation, asking a few questions at a time. Reflect back patterns, challenge my assumptions, identify blind spots, and ask meaningful follow-up questions.</p>
+                    <p>Work through these six stages:</p>
+                    <ol>
+                        <li><strong>Understand myself.</strong> Explore my strengths, weaknesses, values, motivations, working style, and what energizes or drains me.</li>
+                        <li><strong>Envision my ideal life.</strong> Define what a fulfilling ordinary week looks like, considering relationships, health, finances, personal beliefs, autonomy, and purpose.</li>
+                        <li><strong>Clarify my direction.</strong> Identify the problems I want to solve, the skills I want to develop, and the impact I want to have.</li>
+                        <li><strong>Evaluate my options.</strong> Compare opportunities across leadership, culture, compensation, growth, autonomy, stability, and long-term alignment.</li>
+                        <li><strong>Explore possible futures.</strong> Examine best-case, likely, and worst-case scenarios over the next one to five years, including risks, emerging trends, and how easily I could change direction.</li>
+                        <li><strong>Make a grounded decision.</strong> Identify my non-negotiables, trade-offs, and missing information. Build a personalized decision framework and actionable next steps.</li>
+                    </ol>
+                    <p>Be candid, curious, and kind. Don't flatter me or reinforce my existing biases. Help me distinguish genuine desires from fear, ego, external expectations, and what simply sounds impressive. Respect my personal beliefs and challenge me when I'm avoiding difficult trade-offs.</p>
+                    <p><strong>Don't rush to a recommendation. Help me discover what I actually want before helping me decide how to get there.</strong></p>
+                    <p>Start by briefly explaining your approach, then ask me about my current situation, what's prompting this decision, and how I want my everyday life to feel.</p>
+                </div>
+            </div>
         </div>
 
         <div class="post-nav">
@@ -589,5 +629,42 @@
         <p class="copyright">&copy; 2026 Ale Tamez. All rights reserved.</p>
     </footer>
 
+    <script>
+    (function () {
+        var btn = document.getElementById('prompt-copy');
+        var box = document.getElementById('prompt-text');
+        if (!btn || !box) return;
+        var idle = document.getElementById('prompt-copy-idle');
+        var done = document.getElementById('prompt-copy-done');
+        function asText() {
+            var out = [];
+            Array.prototype.forEach.call(box.children, function (el) {
+                if (el.tagName === 'OL') {
+                    Array.prototype.forEach.call(el.children, function (li, i) { out.push((i + 1) + '. ' + li.textContent.replace(/\s+/g, ' ').trim()); });
+                } else {
+                    out.push(el.textContent.replace(/\s+/g, ' ').trim());
+                }
+            });
+            return out.join('\n\n');
+        }
+        function flash() {
+            btn.classList.add('is-done'); idle.hidden = true; done.hidden = false;
+            setTimeout(function () { btn.classList.remove('is-done'); idle.hidden = false; done.hidden = true; }, 2000);
+        }
+        btn.addEventListener('click', function () {
+            var text = asText();
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(text).then(flash, fallback);
+            } else { fallback(); }
+            function fallback() {
+                var ta = document.createElement('textarea');
+                ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+                document.body.appendChild(ta); ta.select();
+                try { document.execCommand('copy'); flash(); } catch (e) {}
+                document.body.removeChild(ta);
+            }
+        });
+    })();
+    </script>
 </body>
 </html>

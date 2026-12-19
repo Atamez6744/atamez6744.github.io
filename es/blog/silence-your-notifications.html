@@ -397,6 +397,20 @@
             .listen-by::before { content: none; }
             .listen-speed { min-width: 3rem; padding: .3rem .5rem; }
         }
+        /* Prompt box with copy button */
+        .article-body .prompt-note { font-size: .95rem; color: var(--fg-muted, var(--text-medium)); margin-bottom: 1rem; }
+        .prompt-box { background: var(--fg-ink-2, #221a4a); border: 2px solid var(--fg-ink-3, #2d2460); border-radius: 14px; margin: 0 0 2rem; overflow: hidden; }
+        .prompt-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .7rem 1rem .7rem 1.25rem; border-bottom: 2px solid var(--fg-ink-3, #2d2460); }
+        .prompt-label { font-family: var(--fg-mono, monospace); font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--fg-teal, #2ee6d0); }
+        .prompt-copy { cursor: pointer; font-family: var(--fg-mono, monospace); font-size: .78rem; font-weight: 700; padding: .45rem .9rem; border-radius: 50px; border: 0; background: var(--fg-marigold, #ffc53d); color: var(--fg-ink, #14102e); box-shadow: 3px 3px 0 var(--fg-magenta, #ff4fa3); transition: transform .15s, box-shadow .15s; }
+        .prompt-copy:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--fg-magenta, #ff4fa3); }
+        .prompt-copy.is-done { background: var(--fg-teal, #2ee6d0); }
+        .prompt-text { padding: 1.1rem 1.25rem .4rem; }
+        .article-body .prompt-text p, .article-body .prompt-text li { font-size: .95rem; line-height: 1.7; margin-bottom: .9rem; }
+        .article-body .prompt-text ol { padding-left: 1.25rem; margin: 0 0 .9rem; }
+        .article-body .prompt-text li { margin-bottom: .55rem; }
+        .article-body .prompt-text li::marker { color: var(--fg-magenta, var(--terracotta)); font-weight: 700; }
+        .article-body .prompt-text strong { color: var(--fg-paper, inherit); }
         @media (prefers-reduced-motion: reduce) { .listen-play { transition: none; } }
         /* Drop cap as a span, so the apostrophe in "I'm" stays normal size */
         html body .article-body p:first-of-type::first-letter { float: none; font: inherit; color: inherit; margin: 0; line-height: inherit; }
@@ -519,7 +533,33 @@
 
             <p>Te deseo, estés donde estés, un 2027 precioso, lleno de aventura, crecimiento, salud y risas.</p>
 
-            <!-- TODO(Ale): the AI reflection prompt promised above goes here, under an h2. -->
+            <h2>El prompt de claridad profesional</h2>
+
+            <p class="prompt-note">Pégalo en ChatGPT, Claude o cualquier asistente de IA.</p>
+
+            <div class="prompt-box">
+                <div class="prompt-head">
+                    <span class="prompt-label">Prompt</span>
+                    <button type="button" class="prompt-copy" id="prompt-copy"><span id="prompt-copy-idle">Copiar prompt</span><span id="prompt-copy-done" hidden>¡Copiado!</span></button>
+                </div>
+                <div class="prompt-text" id="prompt-text">
+                    <p>Actúa como estratega de carrera, coach reflexivo y guía práctico. Ayúdame a tomar una decisión profesional intencional, alineada con quién soy, lo que valoro y la vida que quiero construir.</p>
+                    <p>Antes de evaluar mis oportunidades, ayúdame a entenderme.</p>
+                    <p>Guíame en una conversación interactiva, con pocas preguntas a la vez. Muéstrame los patrones que veas, cuestiona mis suposiciones, identifica mis puntos ciegos y hazme preguntas de seguimiento que valgan la pena.</p>
+                    <p>Trabaja conmigo estas seis etapas:</p>
+                    <ol>
+                        <li><strong>Entenderme.</strong> Explora mis fortalezas, debilidades, valores, motivaciones, mi forma de trabajar y lo que me llena o me drena de energía.</li>
+                        <li><strong>Imaginar mi vida ideal.</strong> Define cómo se ve una semana normal que me haga sentir realizado o realizada, tomando en cuenta mis relaciones, salud, finanzas, creencias personales, autonomía y propósito.</li>
+                        <li><strong>Aclarar mi rumbo.</strong> Identifica los problemas que quiero resolver, las habilidades que quiero desarrollar y el impacto que quiero tener.</li>
+                        <li><strong>Evaluar mis opciones.</strong> Compara las oportunidades en liderazgo, cultura, compensación, crecimiento, autonomía, estabilidad y alineación a largo plazo.</li>
+                        <li><strong>Explorar futuros posibles.</strong> Analiza el mejor escenario, el más probable y el peor para los próximos uno a cinco años, incluyendo riesgos, tendencias emergentes y qué tan fácil sería cambiar de rumbo.</li>
+                        <li><strong>Tomar una decisión con los pies en la tierra.</strong> Identifica mis no negociables, a qué tendría que renunciar y qué información me falta. Construye un marco de decisión a mi medida y próximos pasos concretos.</li>
+                    </ol>
+                    <p>Sé franco, curioso y amable. No me halagues ni refuerces mis sesgos. Ayúdame a distinguir lo que de verdad quiero de lo que nace del miedo, del ego, de las expectativas de otros o de lo que simplemente suena impresionante. Respeta mis creencias personales y cuestióname cuando esté evitando decisiones difíciles.</p>
+                    <p><strong>No te apresures a recomendarme algo. Ayúdame a descubrir lo que de verdad quiero antes de ayudarme a decidir cómo llegar ahí.</strong></p>
+                    <p>Empieza explicando brevemente tu enfoque y luego pregúntame cuál es mi situación actual, qué me está llevando a tomar esta decisión y cómo quiero que se sienta mi día a día.</p>
+                </div>
+            </div>
         </div>
 
         <div class="post-nav">
@@ -589,5 +629,42 @@
         <p class="copyright">&copy; 2026 Ale Tamez. Todos los derechos reservados.</p>
     </footer>
 
+    <script>
+    (function () {
+        var btn = document.getElementById('prompt-copy');
+        var box = document.getElementById('prompt-text');
+        if (!btn || !box) return;
+        var idle = document.getElementById('prompt-copy-idle');
+        var done = document.getElementById('prompt-copy-done');
+        function asText() {
+            var out = [];
+            Array.prototype.forEach.call(box.children, function (el) {
+                if (el.tagName === 'OL') {
+                    Array.prototype.forEach.call(el.children, function (li, i) { out.push((i + 1) + '. ' + li.textContent.replace(/\s+/g, ' ').trim()); });
+                } else {
+                    out.push(el.textContent.replace(/\s+/g, ' ').trim());
+                }
+            });
+            return out.join('\n\n');
+        }
+        function flash() {
+            btn.classList.add('is-done'); idle.hidden = true; done.hidden = false;
+            setTimeout(function () { btn.classList.remove('is-done'); idle.hidden = false; done.hidden = true; }, 2000);
+        }
+        btn.addEventListener('click', function () {
+            var text = asText();
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(text).then(flash, fallback);
+            } else { fallback(); }
+            function fallback() {
+                var ta = document.createElement('textarea');
+                ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+                document.body.appendChild(ta); ta.select();
+                try { document.execCommand('copy'); flash(); } catch (e) {}
+                document.body.removeChild(ta);
+            }
+        });
+    })();
+    </script>
 </body>
 </html>
