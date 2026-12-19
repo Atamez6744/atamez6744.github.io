@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sobre mí | Alejandra Tamez de la Garza</title>
-  <meta name="description" content="Quién soy, lo que me importa, y el trabajo, las charlas y la comunidad que me han formado.">
+  <meta name="description" content="Curiosa, compasiva y fascinada por el potencial humano. Un manifiesto corto sobre lo que creo y lo que me importa.">
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
   <link rel="icon" type="image/png" href="../favicon.png">
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Sobre mí — Ale Tamez">
-  <meta property="og:description" content="Quién soy, lo que me importa, y el trabajo, las charlas y la comunidad que me han formado.">
+  <meta property="og:title" content="Sobre mí | Ale Tamez">
+  <meta property="og:description" content="Curiosa, compasiva y fascinada por el potencial humano. Un manifiesto corto sobre lo que creo y lo que me importa.">
   <meta property="og:image" content="https://alejandratamez.com/social-preview.jpg">
   <meta property="og:url" content="https://alejandratamez.com/es/about.html">
   <meta property="og:site_name" content="Ale Tamez">
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Sobre mí — Ale Tamez">
-  <meta name="twitter:description" content="Quién soy, lo que me importa, y el trabajo, las charlas y la comunidad que me han formado.">
+  <meta name="twitter:title" content="Sobre mí | Ale Tamez">
+  <meta name="twitter:description" content="Curiosa, compasiva y fascinada por el potencial humano. Un manifiesto corto sobre lo que creo y lo que me importa.">
   <meta name="twitter:image" content="https://alejandratamez.com/social-preview.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -417,6 +417,16 @@
       margin-right: 8px;
       margin-top: 4px;
     }
+
+
+    .manifesto p.manifesto-open { font-family: var(--fg-display, inherit); font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.15; font-weight: 700; color: var(--text-dark); margin-bottom: 28px; }
+    .manifesto p.manifesto-open::first-letter { float: none; font-size: inherit; margin: 0; line-height: inherit; font-family: inherit; }
+    .manifesto-list { list-style: none; counter-reset: m; padding: 0; margin: 0 0 32px; }
+    .manifesto-list li { counter-increment: m; position: relative; padding: 14px 0 14px 52px; border-bottom: 1px dashed rgba(203, 194, 234, 0.3); font-size: 1.05rem; line-height: 1.65; color: var(--text-medium); }
+    .manifesto-list li::before { content: counter(m, decimal-leading-zero); position: absolute; left: 0; top: 16px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 0.8rem; letter-spacing: 0.08em; color: var(--terracotta); }
+    .manifesto-list strong { color: var(--text-dark); }
+    .manifesto p.manifesto-verse { font-size: 1.35rem; font-style: italic; color: var(--text-dark); border-left: 4px solid var(--terracotta); padding-left: 18px; line-height: 1.4; }
+    .manifesto-verse span { display: block; font-style: normal; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-medium); margin-top: 8px; font-family: 'IBM Plex Mono', ui-monospace, monospace; }
 
     .about-sidebar {
       position: sticky;
@@ -1144,21 +1154,30 @@
   <section class="about" id="about">
     <div class="container">
       <span class="section-label">Sobre mí</span>
-      <h2 class="section-title">Un poco sobre mí</h2>
+      <h2 class="section-title">Lo que creo</h2>
       <div class="about-grid">
         <div class="manifesto fade-in">
-          <p>Creo que la tecnología más poderosa de cualquier organización es la persona que se niega a aceptar el "así siempre lo hemos hecho." He pasado mi carrera parada en la brecha entre lo que la tecnología puede hacer y lo que las personas están dispuestas a intentar, y mi trabajo siempre ha sido el mismo: hacer que lo desconocido se sienta posible. No llegué a la habilitación en IA por accidente. La busqué. Vi un mundo donde Copilot y la IA generativa podían transformar la forma en que trabajamos, y construí el manual, la capacitación y la red de champions para hacerlo realidad. No porque alguien me lo pidiera, sino porque no podía quedarme quieta sabiendo que el potencial estaba ahí, sin aprovechar.</p>
-
-          <p>Más allá del currículum, soy ENFP y creo que la mejor forma de entender el mundo es mantener la curiosidad. Ya sea tocando el piano (con más corazón que técnica) o liderando un estudio bíblico semanal para mantenerme centrada, me mueve un espíritu de "querer aprenderlo todo" que la IA solo ha acelerado. Crecer entre dos culturas y dos idiomas me dio una doble perspectiva — un regalo que se convirtió en una caja de herramientas profesional hecha de empatía, compasión y unas ganas incansables de evolucionar. Llevo esa dualidad a cada estrategia que construyo y a cada taller que facilito. Y aunque yo dirija la sala, mis dos Shih Tzus, Leo y Santi, siguen siendo los CEOs indiscutibles de mi casa.</p>
-
-          <p>Esto es lo que sé que es verdad: las personas son la transformación o son su freno. Las organizaciones que ganarán la próxima década serán las que tengan el valor de invertir en las personas que usan la tecnología. Quiero trabajar con líderes y equipos que también lo crean, que entiendan que la adopción sin empoderamiento es solo cumplimiento con una sonrisa. Si estás construyendo algo que pone a las personas en el centro, quiero estar en esa conversación. ¡Conectemos!</p>
+          <p class="manifesto-open">La curiosidad me trajo aquí. La compasión me mantiene aquí.</p>
+          <ol class="manifesto-list">
+            <li><strong>La curiosidad es mi brújula.</strong> Prefiero hacer una mejor pregunta que dar la respuesta más rápida.</li>
+            <li><strong>Las personas son la transformación.</strong> La tecnología solo importa en manos de alguien que decide usarla bien.</li>
+            <li><strong>El potencial está en todas partes.</strong> Crece en las condiciones correctas: confianza, espacio para intentar, gente que cree en ti y una cultura donde los valores son parte de la estrategia.</li>
+            <li><strong>La cultura es cómo sucede realmente el trabajo.</strong> La cultura moldea el comportamiento, el comportamiento moldea los resultados, y una estrategia solo cuenta cuando se ejecuta.</li>
+            <li><strong>La compasión es una fortaleza.</strong> Es como te ganas la confianza que hace posible un cambio real.</li>
+            <li><strong>La conexión es mi superpoder.</strong> Todo lo demás es pura logística.</li>
+            <li><strong>El mundo es demasiado grande para verlo desde un solo lugar.</strong> Viajar me mantiene humilde, dos culturas me mantienen curiosa y dos idiomas me dejan escuchar más de la historia.</li>
+            <li><strong>El margen es donde sucede la vida.</strong> Lo cuido como una cita con alguien que amo.</li>
+            <li><strong>"El que no vive para servir, no sirve para vivir."</strong> Las palabras de mi mamá, y mi medida.</li>
+          </ol>
+          <p class="manifesto-verse">"Todo lo que hagan, háganlo de corazón." <span>Colosenses 3:23, mi versículo de vida</span></p>
+          <p class="manifesto-quirks">Para que conste: soy ENFP, toco el piano con más corazón que técnica, dirijo un estudio bíblico cada semana, me obsesiono un poquito con la IA y hago demasiadas preguntas en la cena. Y aunque yo dirija la sala, mis dos Shih Tzus, Leo y Santi, siguen siendo los CEOs indiscutibles de mi casa.</p>
         </div>
         <div class="about-sidebar fade-in">
-          <img src="../IMG_3417.jpeg" alt="Leo y Santi — los verdaderos CEOs" class="dogs-photo">
-          <p class="dogs-caption">Leo y Santi — los verdaderos CEOs</p>
+          <img src="../IMG_3417.jpeg" alt="Leo y Santi, los verdaderos CEOs" class="dogs-photo">
+          <p class="dogs-caption">Leo y Santi, los verdaderos CEOs</p>
           <p class="care-about-title">Lo que me importa</p>
           <div class="care-tags">
-            <span class="care-tag">Personas</span> <span class="care-tag">Perros</span> <span class="care-tag">Viajes</span> <span class="care-tag">Fe</span> <span class="care-tag">IA</span> <span class="care-tag">Cultura</span> <span class="care-tag">Autoconocimiento</span> <span class="care-tag">Comunidad</span>
+            <span class="care-tag">Personas</span> <span class="care-tag">Agencia humana</span> <span class="care-tag">IA</span> <span class="care-tag">Descubrimiento</span> <span class="care-tag">Escritura</span> <span class="care-tag">Fe</span> <span class="care-tag">Servicio</span> <span class="care-tag">Comunidad</span> <span class="care-tag">Cultura</span> <span class="care-tag">Viajes</span> <span class="care-tag">Perros</span>
           </div>
         </div>
       </div>

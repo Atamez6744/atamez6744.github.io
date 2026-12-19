@@ -3389,3 +3389,58 @@ es: <strong>No te apresures a recomendarme algo. Ayúdame a descubrir lo que de 
 
 en: Start by briefly explaining your approach, then ask me about my current situation, what's prompting this decision, and how I want my everyday life to feel.
 es: Empieza explicando brevemente tu enfoque y luego pregúntame cuál es mi situación actual, qué me está llevando a tomar esta decisión y cómo quiero que se sienta mi día a día.
+
+en: About | Ale Tamez
+es: Sobre mí | Ale Tamez
+
+en: Leo and Santi, the real CEOs
+es: Leo y Santi, los verdaderos CEOs
+
+en: Leo &amp; Santi, the real CEOs
+es: Leo y Santi, los verdaderos CEOs
+
+en: <span class="care-tag">People</span> <span class="care-tag">Human agency</span> <span class="care-tag">AI</span> <span class="care-tag">Discovery</span> <span class="care-tag">Writing</span> <span class="care-tag">Faith</span> <span class="care-tag">Service</span> <span class="care-tag">Community</span> <span class="care-tag">Culture</span> <span class="care-tag">Travel</span> <span class="care-tag">Dogs</span>
+es: <span class="care-tag">Personas</span> <span class="care-tag">Agencia humana</span> <span class="care-tag">IA</span> <span class="care-tag">Descubrimiento</span> <span class="care-tag">Escritura</span> <span class="care-tag">Fe</span> <span class="care-tag">Servicio</span> <span class="care-tag">Comunidad</span> <span class="care-tag">Cultura</span> <span class="care-tag">Viajes</span> <span class="care-tag">Perros</span>
+
+# ---------------------------------------------------------------- About: short manifesto (Dec 2026)
+en: Curious, compassionate, and fascinated by human potential. A short manifesto on what I believe and what I care about.
+es: Curiosa, compasiva y fascinada por el potencial humano. Un manifiesto corto sobre lo que creo y lo que me importa.
+
+en: What I Believe
+es: Lo que creo
+
+en: Curiosity got me here. Compassion keeps me here.
+es: La curiosidad me trajo aquí. La compasión me mantiene aquí.
+
+en: <strong>Curiosity is my compass.</strong> I would rather ask a better question than give the fastest answer.
+es: <strong>La curiosidad es mi brújula.</strong> Prefiero hacer una mejor pregunta que dar la respuesta más rápida.
+
+en: <strong>People are the transformation.</strong> Technology only matters in the hands of someone who chooses to use it well.
+es: <strong>Las personas son la transformación.</strong> La tecnología solo importa en manos de alguien que decide usarla bien.
+
+en: <strong>Potential is everywhere.</strong> It grows in the right conditions: trust, room to try, people who believe in you, and a culture where values are part of the strategy.
+es: <strong>El potencial está en todas partes.</strong> Crece en las condiciones correctas: confianza, espacio para intentar, gente que cree en ti y una cultura donde los valores son parte de la estrategia.
+
+en: <strong>Culture is how work really happens.</strong> Culture shapes behavior, behavior shapes results, and a strategy only counts once it is executed.
+es: <strong>La cultura es cómo sucede realmente el trabajo.</strong> La cultura moldea el comportamiento, el comportamiento moldea los resultados, y una estrategia solo cuenta cuando se ejecuta.
+
+en: <strong>Compassion is a strength.</strong> It is how you earn the trust that makes real change possible.
+es: <strong>La compasión es una fortaleza.</strong> Es como te ganas la confianza que hace posible un cambio real.
+
+en: <strong>Connection is my superpower.</strong> Everything else is just logistics.
+es: <strong>La conexión es mi superpoder.</strong> Todo lo demás es pura logística.
+
+en: <strong>The world is too big to see from one place.</strong> Travel keeps me humble, two cultures keep me curious, and two languages let me hear more of the story.
+es: <strong>El mundo es demasiado grande para verlo desde un solo lugar.</strong> Viajar me mantiene humilde, dos culturas me mantienen curiosa y dos idiomas me dejan escuchar más de la historia.
+
+en: <strong>Margin is where life happens.</strong> I protect it like a date with someone I love.
+es: <strong>El margen es donde sucede la vida.</strong> Lo cuido como una cita con alguien que amo.
+
+en: <strong>"El que no vive para servir, no sirve para vivir."</strong> Whoever does not live to serve is not fit to live. My mother's words, and my measure.
+es: <strong>"El que no vive para servir, no sirve para vivir."</strong> Las palabras de mi mamá, y mi medida.
+
+en: "Whatever you do, do it from the heart." <span>Colossians 3:23, my life verse</span>
+es: "Todo lo que hagan, háganlo de corazón." <span>Colosenses 3:23, mi versículo de vida</span>
+
+en: For the record: I'm an ENFP who plays piano with more heart than skill, hosts a weekly Bible study, gets a little obsessed with AI, and asks too many questions at dinner. And while I might lead the room, my two Shih Tzus, Leo and Santi, remain the undisputed CEOs of my home.
+es: Para que conste: soy ENFP, toco el piano con más corazón que técnica, dirijo un estudio bíblico cada semana, me obsesiono un poquito con la IA y hago demasiadas preguntas en la cena. Y aunque yo dirija la sala, mis dos Shih Tzus, Leo y Santi, siguen siendo los CEOs indiscutibles de mi casa.
