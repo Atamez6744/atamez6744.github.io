@@ -3328,3 +3328,6 @@ es: Así que sé valiente. Pide lo que quieres. Haz el bien sin mirar a quién. 
 
 en: Wishing you, wherever you are, a lovely 2027 full of adventure, growth, health, and laughter.
 es: Te deseo, estés donde estés, un 2027 precioso, lleno de aventura, crecimiento, salud y risas.
+
+en: Ale smiling in a selfie on a grassy cliff above a small sandy cove, with a long wave breaking in the ocean behind her.
+es: Ale sonriendo en una selfie sobre un acantilado con pasto, arriba de una pequeña caleta de arena, con una ola larga rompiendo en el mar detrás de ella.
