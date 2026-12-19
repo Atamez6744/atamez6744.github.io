@@ -3252,3 +3252,79 @@ es: Cuéntame en qué punto están: apenas tienen las licencias, el lanzamiento 
 
 en: <a class="btn primary" href="https://calendly.com/alejandratamez" target="_blank" rel="noopener" onclick="if (window.Calendly) { Calendly.initPopupWidget({url: 'https://calendly.com/alejandratamez'}); return false; }">Book a strategy call</a> <a class="btn ghost" href="mailto:hola@alejandratamez.com">Email me</a> <a class="btn ghost" href="https://www.linkedin.com/in/alejandra-tamez-delagarza/" target="_blank" rel="noopener">LinkedIn</a>
 es: <a class="btn primary" href="https://calendly.com/alejandratamez" target="_blank" rel="noopener" onclick="if (window.Calendly) { Calendly.initPopupWidget({url: 'https://calendly.com/alejandratamez'}); return false; }">Agenda una llamada estratégica</a> <a class="btn ghost" href="mailto:hola@alejandratamez.com">Escríbeme</a> <a class="btn ghost" href="https://www.linkedin.com/in/alejandra-tamez-delagarza/" target="_blank" rel="noopener">LinkedIn</a>
+
+# ---------------------------------------------------------------- Post: Silence Your Notifications
+en: Reflection
+es: Reflexión
+
+en: Silence Your Notifications
+es: Silencia tus notificaciones
+
+en: Silence Your Notifications | Ale Tamez
+es: Silencia tus notificaciones | Ale Tamez
+
+en: My biggest lesson of the year, typed as a voice note from a hammock: tune out what pulls you away from yourself, and practice yes on the small things so you are ready for the big ones.
+es: La lección más grande de mi año, dictada como nota de voz desde una hamaca: silencia lo que te aleja de ti y practica el sí en lo pequeño, para que lo grande no te tome por sorpresa.
+
+en: December 19, 2026 &middot; 3 min read
+es: 19 de diciembre de 2026 &middot; 3 min de lectura
+
+en: Listen to this post
+es: Escucha esta entrada
+
+en: Play
+es: Reproducir
+
+en: Pause
+es: Pausar
+
+en: Listen
+es: Escucha
+
+en: Read by Ale
+es: Narrado por Ale, en inglés
+
+en: Playback position
+es: Posición de reproducción
+
+en: Playback speed
+es: Velocidad de reproducción
+
+en: <span class="dropcap">I</span>'m sitting in a hammock, typing this as a voice note. Not exactly the "go analog for a week" ending to the year I promised myself.
+es: <span class="dropcap">E</span>stoy sentada en una hamaca, escribiendo esto como nota de voz. No es exactamente el cierre de año de "una semana sin pantallas" que me había prometido.
+
+en: So much is moving right now. I'm excited in the best way, and also a little restless. I keep thinking about the changes ahead and how the seeds we plant always pay off later.
+es: Se están moviendo muchísimas cosas ahora mismo. Estoy emocionada de la mejor manera, y también un poco inquieta. No dejo de pensar en los cambios que vienen y en cómo las semillas que sembramos siempre dan fruto después.
+
+en: I want to write more about the things that matter to me, so I'm adding audio to my blogs. So much online sounds generic and monotone these days. Hearing my voice feels like the quickest way for you to know the real me, and the quickest proof there's a real person behind this site. I asked Claude about it, and it said hearing my accent would build trust. Lol, I'm not sure about that one.
+es: Quiero escribir más sobre las cosas que me importan, así que voy a agregarle audio a mis blogs. Hoy en día, tanto de lo que hay en internet suena genérico y monótono. Escuchar mi voz me parece la forma más rápida de que conozcas a la verdadera yo, y la prueba más rápida de que hay una persona real detrás de este sitio. Le pregunté a Claude y me dijo que escuchar mi acento generaría confianza. Jaja, de eso no estoy tan segura.
+
+en: Anyway, let's get to the good part.
+es: En fin, vamos a lo bueno.
+
+en: Silence your notifications. That's one of my biggest lessons this year. I don't only mean your phone. I mean the people and environments that keep pulling you away from who you are and what you want to pursue.
+es: Silencia tus notificaciones. Es una de las lecciones más grandes de mi año. Y no hablo solo de tu celular. Hablo de las personas y los entornos que te siguen alejando de quién eres y de lo que quieres alcanzar.
+
+en: Recently I sat down with myself for a big girl pants conversation. What do I want my work to look like? How should it feel? Where should it take me? And who do I want around me while I do it? I used AI to guide the exercise, and I'll drop the prompt at the bottom if you want to try it.
+es: Hace poco me puse los pantalones y me senté a tener una plática seria conmigo misma. ¿Cómo quiero que se vea mi trabajo? ¿Cómo quiero que se sienta? ¿A dónde quiero que me lleve? ¿Y a quién quiero tener cerca mientras lo hago? Usé IA para guiar el ejercicio, y dejo el prompt al final por si quieres intentarlo.
+
+en: I laughed a lot. And I was reminded of how I feel when I'm working on something that excites me, what motivates me, and the kind of people I attract, admire, and keep. That last part matters most to me. Intellectual companionship, complementary strengths, and building with people who share your values make everything else flow so much easier.
+es: Me reí muchísimo. Y recordé cómo me siento cuando trabajo en algo que me emociona, qué me motiva y el tipo de personas que atraigo, admiro y mantengo cerca. Esa última parte es la que más me importa. La compañía intelectual, las fortalezas que se complementan y construir con gente que comparte tus valores hacen que todo lo demás fluya muchísimo más fácil.
+
+en: This is a great season for reflection, and for finding the people who fan your flames.
+es: Esta es una gran temporada para reflexionar, y para encontrar a las personas que avivan tu fuego.
+
+en: Here's the thing about big moments. They reward the small reps you did before them.
+es: Esto es lo que pasa con los grandes momentos. Recompensan las pequeñas repeticiones que hiciste antes de que llegaran.
+
+en: If you want to write a book one day, it's so much easier if you already write your thoughts down and share them. If you want to run a marathon, it's so much easier if you already run five miles a few times a week. And if you want to say yes when the big opportunity knocks, it's so much easier if you've been practicing yes on the small ones. The coffee with someone new. The panel nobody else wanted. The project slightly over your head. Every small yes teaches your brain that stepping in is safe, so when the big one shows up, you say yes without hesitation.
+es: Si algún día quieres escribir un libro, es muchísimo más fácil si ya escribes tus ideas y las compartes. Si quieres correr un maratón, es muchísimo más fácil si ya corres ocho kilómetros varias veces por semana. Y si quieres decir que sí cuando la gran oportunidad toque a tu puerta, es muchísimo más fácil si has estado practicando el sí con las pequeñas. El café con alguien nuevo. El panel que nadie más quería. El proyecto que te queda un poquito grande. Cada pequeño sí le enseña a tu cerebro que dar el paso es seguro, así que cuando llega el grande, dices que sí sin dudarlo.
+
+en: This year I said yes to so many things, big and small. They led me to special people, to places I never expected to go, to a seat at the table, and to some of the most interesting conversations of my life with people I deeply respect.
+es: Este año dije que sí a muchísimas cosas, grandes y pequeñas. Me llevaron a personas especiales, a sitios que nunca imaginé conocer, a un lugar en la mesa y a algunas de las conversaciones más interesantes de mi vida con personas a las que respeto profundamente.
+
+en: So be bold. Make the ask. Pay it forward. Silence your notifications. And keep growing. When the big opportunity comes knocking, you'll be so thankful you kept writing, running, and building.
+es: Así que sé valiente. Pide lo que quieres. Haz el bien sin mirar a quién. Silencia tus notificaciones. Y sigue creciendo. Cuando la gran oportunidad toque a tu puerta, vas a agradecer muchísimo haber seguido escribiendo, corriendo y construyendo.
+
+en: Wishing you, wherever you are, a lovely 2027 full of adventure, growth, health, and laughter.
+es: Te deseo, estés donde estés, un 2027 precioso, lleno de aventura, crecimiento, salud y risas.
