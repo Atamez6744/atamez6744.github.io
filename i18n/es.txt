@@ -3389,3 +3389,31 @@ es: <strong>No te apresures a recomendarme algo. Ayúdame a descubrir lo que de 
 
 en: Start by briefly explaining your approach, then ask me about my current situation, what's prompting this decision, and how I want my everyday life to feel.
 es: Empieza explicando brevemente tu enfoque y luego pregúntame cuál es mi situación actual, qué me está llevando a tomar esta decisión y cómo quiero que se sienta mi día a día.
+
+# ---------------------------------------------------------------- About: Career Compass rewrite (Dec 2026)
+en: Organizational strategist helping leaders rethink how their organizations work in the age of AI. Who I am, how I work, and what I care about.
+es: Estratega organizacional que ayuda a líderes a repensar cómo trabajan sus organizaciones en la era de la IA. Quién soy, cómo trabajo y lo que me importa.
+
+en: About | Ale Tamez
+es: Sobre mí | Ale Tamez
+
+en: As an organizational strategist, I help leaders rethink how their organizations work in the age of artificial intelligence. My goal is simple to say and hard to do: use technology to expand what people can do, improve business results, and make room for more meaningful work. AI is not the transformation. People are. The technology only matters once someone uses it to work differently.
+es: Soy estratega organizacional y ayudo a líderes a repensar cómo trabajan sus organizaciones en la era de la inteligencia artificial. Mi meta es fácil de decir y difícil de lograr: usar la tecnología para ampliar lo que las personas pueden hacer, mejorar los resultados del negocio y abrir espacio para un trabajo con más sentido. La IA no es la transformación. Las personas lo son. La tecnología solo importa cuando alguien la usa para trabajar de otra manera.
+
+en: Here is what my work looks like when it's going well. I start by discovering, digging into a hard problem until I understand it differently than I did on day one. I connect what I find across psychology, technology, business, and human behavior, then design the strategy or framework that fits. I write and speak about what I learn, because clarity travels further than any slide deck. And I stay close enough to the work to help people use it, see their own potential, and own the result. That is how I led AI adoption across 13,000+ enterprise seats, and it is what I now bring to organizations as an independent consultant.
+es: Así se ve mi trabajo cuando va bien. Empiezo por descubrir: me meto a fondo en un problema difícil hasta entenderlo de una forma distinta a la del primer día. Conecto lo que encuentro entre la psicología, la tecnología, los negocios y el comportamiento humano, y luego diseño la estrategia o el marco de trabajo que encaja. Escribo y hablo sobre lo que aprendo, porque la claridad llega más lejos que cualquier presentación. Y me mantengo lo bastante cerca del trabajo para ayudar a las personas a usarlo, a ver su propio potencial y a hacerse dueñas del resultado. Así lideré la adopción de IA en más de 13,000 licencias empresariales, y es lo que hoy llevo a las organizaciones como consultora independiente.
+
+en: I do my best work with leaders who trust me with outcomes, give their teams room to experiment and improve, and treat values as part of the strategy instead of a poster on the wall. If you need someone to run a training calendar, I'm probably not your person. If you want a partner to help your people and your business become what they are capable of becoming, I'd love to hear what you're working on.
+es: Hago mi mejor trabajo con líderes que me confían los resultados, dan a sus equipos espacio para experimentar y mejorar, y tratan los valores como parte de la estrategia y no como un póster en la pared. Si buscas a alguien que administre un calendario de capacitaciones, probablemente no soy la persona indicada. Si quieres una aliada que ayude a tu gente y a tu negocio a convertirse en lo que son capaces de ser, me encantaría saber en qué estás trabajando.
+
+en: Beyond the work, I'm an ENFP who leads with my heart and my values. I was born in Mexico, Monterrey is still my family's home base, and I live and work in English and Spanish. That is why bringing AI education to Spanish speakers in their own language matters so much to me. I'm a woman of faith, and I carry my mother's words with me: <em>"El que no vive para servir, no sirve para vivir."</em> Whoever does not live to serve is not fit to live. You'll find me playing piano (with more heart than skill), hosting a weekly Bible study, or protecting my margin, because margin is where life happens. And while I might lead the room, my two Shih Tzus, Leo and Santi, remain the undisputed CEOs of my home.
+es: Más allá del trabajo, soy ENFP y me guío por el corazón y por mis valores. Nací en México, Monterrey sigue siendo el hogar de mi familia, y vivo y trabajo en inglés y en español. Por eso me importa tanto llevar la educación en IA a quienes hablan español, en su propio idioma. Soy una mujer de fe y llevo conmigo las palabras de mi mamá: <em>"El que no vive para servir, no sirve para vivir."</em> Me vas a encontrar tocando el piano (con más corazón que técnica), dirigiendo un estudio bíblico cada semana o cuidando mi margen, porque el margen es donde sucede la vida. Y aunque yo dirija la sala, mis dos Shih Tzus, Leo y Santi, siguen siendo los CEOs indiscutibles de mi casa.
+
+en: Leo and Santi, the real CEOs
+es: Leo y Santi, los verdaderos CEOs
+
+en: Leo &amp; Santi, the real CEOs
+es: Leo y Santi, los verdaderos CEOs
+
+en: <span class="care-tag">People</span> <span class="care-tag">Human agency</span> <span class="care-tag">AI</span> <span class="care-tag">Discovery</span> <span class="care-tag">Writing</span> <span class="care-tag">Faith</span> <span class="care-tag">Service</span> <span class="care-tag">Community</span> <span class="care-tag">Culture</span> <span class="care-tag">Travel</span> <span class="care-tag">Dogs</span>
+es: <span class="care-tag">Personas</span> <span class="care-tag">Agencia humana</span> <span class="care-tag">IA</span> <span class="care-tag">Descubrimiento</span> <span class="care-tag">Escritura</span> <span class="care-tag">Fe</span> <span class="care-tag">Servicio</span> <span class="care-tag">Comunidad</span> <span class="care-tag">Cultura</span> <span class="care-tag">Viajes</span> <span class="care-tag">Perros</span>
