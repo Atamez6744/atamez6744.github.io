@@ -237,7 +237,41 @@
   <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
   <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
 
+  <!-- Tells search engines who this site is about. Keep sameAs in step with the profiles you use. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://alejandratamez.com/#person",
+        "name": "Alejandra Tamez",
+        "alternateName": ["Ale Tamez", "Alejandra Tamez de la Garza"],
+        "url": "https://alejandratamez.com/",
+        "image": "https://alejandratamez.com/headshot-2026.png",
+        "jobTitle": "AI Strategy & Organizational Change Consultant",
+        "description": "AI strategy and organizational change consultant in Austin, Texas. Helps business leaders turn AI into business strategy, redesigned work, and measurable outcomes.",
+        "email": "mailto:hola@alejandratamez.com",
+        "address": { "@type": "PostalAddress", "addressLocality": "Austin", "addressRegion": "TX", "addressCountry": "US" },
+        "knowsLanguage": ["en", "es"],
+        "knowsAbout": ["AI strategy", "AI adoption", "Organizational change management", "AI enablement", "Future of work"],
+        "sameAs": ["https://www.linkedin.com/in/alejandra-tamez-delagarza/"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://alejandratamez.com/#website",
+        "name": "Soul Wired",
+        "alternateName": "Alejandra Tamez",
+        "url": "https://alejandratamez.com/",
+        "inLanguage": ["en", "es"],
+        "publisher": { "@id": "https://alejandratamez.com/#person" }
+      }
+    ]
+  }
+  </script>
+
   <!-- i18n:head -->
+  <link rel="canonical" href="https://alejandratamez.com/">
   <link rel="alternate" hreflang="en" href="https://alejandratamez.com/">
   <link rel="alternate" hreflang="es" href="https://alejandratamez.com/es/">
   <link rel="alternate" hreflang="x-default" href="https://alejandratamez.com/">

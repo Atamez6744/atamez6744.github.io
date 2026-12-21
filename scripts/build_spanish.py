@@ -325,9 +325,9 @@ def strip_i18n(page_html):
     return re.sub(r"\s*<!-- i18n:head -->.*?<!-- /i18n:head -->", "", page_html, flags=re.S)
 
 
-def inject(page_html, switch, alternates):
+def inject(page_html, switch, alternates, canonical):
     page_html = strip_i18n(page_html)
-    head_block = f"\n  <!-- i18n:head -->\n  {alternates}\n  {SWITCH_CSS}\n  {TYPE_CSS}\n  {THEME_LINKS}\n  <!-- /i18n:head -->"
+    head_block = f"\n  <!-- i18n:head -->\n  <link rel=\"canonical\" href=\"{canonical}\">\n  {alternates}\n  {SWITCH_CSS}\n  {TYPE_CSS}\n  {THEME_LINKS}\n  <!-- /i18n:head -->"
     page_html = page_html.replace("</head>", head_block + "\n</head>", 1)
     # Put the switch right after the nav links list, inside the nav bar.
     m = re.search(r'(<ul class="nav-links"[^>]*>.*?</ul>)', page_html, re.S)
@@ -377,7 +377,7 @@ def main():
         es_html = es_html.replace('<html lang="en">', '<html lang="es">', 1)
         es_html = es_html.replace(f'content="{page_url(rel)}"', f'content="{page_url(ES_DIR + "/" + rel)}"')
         es_html = rewrite_links(es_html, rel, es_pages)
-        es_html = inject(es_html, switch_html("es", relpath(rel, f"{ES_DIR}/{rel}")), alternates_html(rel))
+        es_html = inject(es_html, switch_html("es", relpath(rel, f"{ES_DIR}/{rel}")), alternates_html(rel), page_url(f"{ES_DIR}/{rel}"))
         dest = os.path.join(out_dir, rel)
         os.makedirs(os.path.dirname(dest), exist_ok=True)
         with open(dest, "w", encoding="utf-8") as f:
@@ -391,7 +391,7 @@ def main():
         target = f"{ES_DIR}/{rel}" if rel in es_pages else f"{ES_DIR}/index.html"
         href = relpath(target, rel)
         alt = alternates_html(rel) if rel in es_pages else ""
-        new = inject(src, switch_html("en", href), alt)
+        new = inject(src, switch_html("en", href), alt, page_url(rel))
         if new != src:
             with open(path, "w", encoding="utf-8") as f:
                 f.write(new)
