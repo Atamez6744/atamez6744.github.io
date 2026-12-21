@@ -293,8 +293,14 @@ TYPE_CSS = """<style id="type-css">
   </style>"""
 
 
+# Google Analytics 4 (property "alejandratamez.com", web stream "Soul Wired").
+GA_ID = "G-DMZWPS91X1"
+GA_TAG = f"""<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>
+  <script>window.dataLayer = window.dataLayer || []; function gtag(){{dataLayer.push(arguments);}} gtag('js', new Date()); gtag('config', '{GA_ID}');</script>"""
+
 # Field Guide theme (ink and neon): its fonts plus theme.css, loaded last on every page.
-THEME_LINKS = """<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Newsreader:ital,opsz,wght@1,6..72,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+THEME_LINKS = GA_TAG + """
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Newsreader:ital,opsz,wght@1,6..72,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/theme.css">
   <script src="/comments.js" defer></script>"""
 
