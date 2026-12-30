@@ -3520,3 +3520,6 @@ es: =
 
 en: Dad and I while he visited me in DC 2020.
 es: Mi papá y yo cuando me visitó en DC en 2020.
+
+en: Spotify player: DtMF by Bad Bunny
+es: Reproductor de Spotify: DtMF de Bad Bunny
