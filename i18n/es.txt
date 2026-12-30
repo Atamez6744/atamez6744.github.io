@@ -3444,3 +3444,79 @@ es: "Todo lo que hagan, háganlo de corazón." <span>Colosenses 3:23, mi versíc
 
 en: For the record: I'm an ENFP who plays piano with more heart than skill, hosts a weekly Bible study, gets a little obsessed with AI, and asks too many questions at dinner. And while I might lead the room, my two Shih Tzus, Leo and Santi, remain the undisputed CEOs of my home.
 es: Para que conste: soy ENFP, toco el piano con más corazón que técnica, dirijo un estudio bíblico cada semana, me obsesiono un poquito con la IA y hago demasiadas preguntas en la cena. Y aunque yo dirija la sala, mis dos Shih Tzus, Leo y Santi, siguen siendo los CEOs indiscutibles de mi casa.
+
+# ---------------------------------------------------------------- Post: Recordar es vivir
+en: Recordar es vivir
+es: =
+
+en: Recordar es vivir | Ale Tamez
+es: =
+
+en: To remember is to live. On how much changed this year, out there and in here, the people who change us, and what my dad taught me about living my faith.
+es: Recordar es vivir. Sobre todo lo que cambió este año, allá afuera y aquí adentro, las personas que nos cambian y lo que mi papá me enseñó sobre vivir mi fe.
+
+en: Ale and her dad smiling side by side on a brick plaza lined with trees, him in a light button-up shirt with a pen in the pocket, her in a black and white print dress.
+es: Ale y su papá sonriendo, uno al lado del otro, en una plaza de ladrillo con árboles; él con camisa clara y una pluma en el bolsillo, ella con un vestido estampado en blanco y negro.
+
+en: December 30, 2026 &middot; 4 min read
+es: 30 de diciembre de 2026 &middot; 4 min de lectura
+
+en: To remember is to live. That's what my title says, and it's what I've been doing all week.
+es: Recordar es vivir. Eso dice mi título, y es lo que he estado haciendo toda la semana.
+
+en: As the year comes to an end, I keep thinking about how much has changed, out there and in here.
+es: Ahora que termina el año, no dejo de pensar en todo lo que ha cambiado, allá afuera y aquí adentro.
+
+en: Out there, four astronauts went around the moon and came home. The World Cup came to Monterrey, the city where I was born. Got to experience "quiere volar" (if you know you know) and one of the best concerts I've ever attended alongside 400k ppl. AI started cracking math problems we used to call impossible. And the Grammys gave Album of the Year to a record in Spanish for the first time. Its name? <em>Debí Tirar Más Fotos.</em> I should have taken more photos. Benito, I feel you.
+es: Allá afuera, cuatro astronautas le dieron la vuelta a la luna y regresaron a casa. El Mundial llegó a Monterrey, la ciudad donde nací. Me tocó vivir el "quiere volar" (si sabes, sabes) y uno de los mejores conciertos de mi vida, junto a 400 mil personas. La IA empezó a resolver problemas matemáticos que antes llamábamos imposibles. Y los Grammy le dieron el Álbum del Año a un disco en español por primera vez. ¿Cómo se llama? <em>Debí Tirar Más Fotos.</em> Benito, te entiendo.
+
+en: In here, I wrote a goodbye letter to a job, and then I stayed. Someone threw burger buns at my car because of my parking skills. I stood on a stage for the first time, nervous, in front of a very technical audience, and then came back for more. Reddit asked me if I was an AI and I believed Jensen Huang was one of the good ones. Idealistic, I know.
+es: Aquí adentro, le escribí una carta de despedida a un trabajo, y luego me quedé. Alguien le aventó panes de hamburguesa a mi carro por mi manera de estacionarme. Me paré en un escenario por primera vez, nerviosa, frente a un público muy técnico, y luego regresé por más. Reddit me preguntó si yo era una IA, y creí que Jensen Huang era de los buenos. Idealista, ya sé.
+
+en: It really does feel like I've lived so many lives this year. But that is us millennials. I moved to the USA as a teenager, and 25 days later it was September 11. Since then we've made it through two wars, a financial crash, a pandemic, layoffs, and several "once in a lifetime" events before turning 40. We also survived dial up, low rise jeans, and ranking our friends in a Top 8. Thanks, Tom.
+es: De verdad siento que viví muchas vidas este año. Pero así somos los millennials. Me mudé a Estados Unidos en la adolescencia, y 25 días después fue el 11 de septiembre. Desde entonces hemos sobrevivido dos guerras, una crisis financiera, una pandemia, despidos y varios eventos de esos que pasan "una vez en la vida", todo antes de cumplir 40. También sobrevivimos el internet por teléfono, los jeans a la cadera y el Top 8 donde le poníamos ranking a nuestros amigos. Gracias, Tom.
+
+en: We used to pregame at midnight and go out in heels in the snow. We brought a little camera and took a ton of pictures. Somehow we made it home at sunrise, uploaded them all to Facebook, and tagged people one by one. What were we thinking? And we danced. Man, did we dance.
+es: Empezábamos la previa a medianoche y salíamos en tacones en plena nieve. Llevábamos una camarita y tomábamos montones de fotos. De alguna manera llegábamos a casa al amanecer, las subíamos todas a Facebook y etiquetábamos a la gente, uno por uno. ¿En qué estábamos pensando? Y bailábamos. Ay, cómo bailábamos.
+
+en: Have you noticed all the nostalgia happening around us? Little digital cameras are back. So are vinyl, film, and handwritten letters. People are building analog rooms in their homes, hosting dinners with the phones in a basket, and walking five miles around the lake with strangers just to talk. (Shoutout to <a href="https://www.meetup.com/the-board-walks/" target="_blank" rel="noopener">The Board Walks</a> in ATX.)
+es: ¿Has notado toda la nostalgia que nos rodea? Regresaron las camaritas digitales. También los viniles, los rollos de película y las cartas escritas a mano. La gente está armando cuartos análogos en su casa, organizando cenas con los celulares en una canasta y caminando ocho kilómetros alrededor del lago con desconocidos, solo para platicar. (Un saludo a <a href="https://www.meetup.com/the-board-walks/" target="_blank" rel="noopener">The Board Walks</a> en ATX.)
+
+en: And here's the paradox: we're using the newest technology we have to get back to our dearest moments. This Christmas I've been using AI to bring old family pictures to life, my sisters and me when we were little, my grandparents with my parents as children. The future keeps handing me the past.
+es: Y aquí está la paradoja: usamos la tecnología más nueva que tenemos para volver a nuestros momentos más queridos. Esta Navidad he estado usando IA para darles vida a viejas fotos familiares, mis hermanas y yo cuando éramos chiquitas, mis abuelos con mis papás de niños. El futuro me sigue entregando el pasado.
+
+en: Maybe we were onto something back then. We lived it, we saved it, and we named everyone who was there.
+es: Tal vez en aquel entonces ya íbamos por buen camino. Lo vivimos, lo guardamos y nombramos a todos los que estuvieron ahí.
+
+en: For me, it's always about the people. Experiences shape me, but people change me. I default to my reactive, quixotic self, and every Quijote needs a Sancho, someone who loves you enough to say, "Ale, that's a windmill." When I find those people, at work, on a trip, in a community, I hold on tight. We trade pieces of ourselves, and somehow we all walk away with more.
+es: Para mí, siempre se trata de las personas. Las experiencias me dan forma, pero las personas me cambian. Por naturaleza soy reactiva y quijotesca, y todo Quijote necesita un Sancho, alguien que te quiera lo suficiente para decirte: "Ale, eso es un molino de viento". Cuando encuentro a esas personas, en el trabajo, en un viaje, en una comunidad, no las suelto. Intercambiamos pedacitos de nosotros mismos y, de alguna manera, todos salimos con más.
+
+en: This year my word was alignment. It kept me grounded, and it also haunted me, because I could barely function without it, and I couldn't find it. Things fell off.
+es: Este año mi palabra fue alineación. Me mantuvo con los pies en la tierra y también me persiguió, porque apenas podía funcionar sin ella, y no la encontraba. Las cosas se fueron cayendo.
+
+en: Then in October, a door closed. What I felt surprised me. It felt wonderful. I had outgrown my mold and my environment, and I finally understood that my people were somewhere else. I carry so much gratitude for those who helped me grow there. And I was ready to be seen for who I really am, which is what we all want.
+es: Luego, en octubre, se cerró una puerta. Lo que sentí me sorprendió. Se sintió maravilloso. Mi molde y mi entorno ya me quedaban chicos, y por fin entendí que mi gente estaba en otra parte. Llevo conmigo muchísima gratitud por quienes me ayudaron a crecer ahí. Y estaba lista para que me vieran como soy de verdad, que es lo que todos queremos.
+
+en: Losing my dad was the hardest lesson of this year. Having spent close to 60 days with him is my joy, and nothing went unsaid. God knows His perfect timing.
+es: Perder a mi papá fue la lección más dura de este año. Haber pasado cerca de 60 días con él es mi alegría, y nada se quedó sin decir. Los tiempos de Dios son perfectos.
+
+en: My dad taught us <em>con hechos, más que palabras</em>, with actions, more than words. Looking back, he was living a verse I keep close, James 2:18: "Show me your faith without works, and I by my works will show you my faith."
+es: Mi papá nos enseñó <em>con hechos, más que palabras</em>. Mirando hacia atrás, estaba viviendo un versículo que llevo muy cerca, Santiago 2:18: "Muéstrame tu fe sin tus obras, y yo te mostraré mi fe por mis obras".
+
+en: That was him. And that is alignment: what I believe and what I do, finally matching. He had been showing me all along.
+es: Así era él. Y eso es la alineación: que lo que creo y lo que hago por fin coincidan. Él me lo había estado mostrando todo el tiempo.
+
+en: Henrik Werdelin writes about <a href="https://werdelin.substack.com/p/refounding" target="_blank" rel="noopener">refounding</a>, rebuilding a company as if you were starting it today. I think people can do it too. I did it when I left Mexico. I did it when I moved to Austin without knowing a soul. I'm doing it now. Each time, I ask myself: What do I keep? What do I release? Who comes with me?
+es: Henrik Werdelin escribe sobre <a href="https://werdelin.substack.com/p/refounding" target="_blank" rel="noopener">refundar</a>, reconstruir una empresa como si la empezaras hoy. Creo que las personas también podemos hacerlo. Lo hice cuando me fui de México. Lo hice cuando me mudé a Austin sin conocer a nadie. Lo estoy haciendo ahora. Cada vez me pregunto: ¿Qué conservo? ¿Qué suelto? ¿Quién viene conmigo?
+
+en: My dad taught me how to live my faith. My friends taught me how to laugh at myself. Strangers taught me how much bigger the world is than my own understanding of it.
+es: Mi papá me enseñó a vivir mi fe. Mis amigos me enseñaron a reírme de mí misma. Los desconocidos me enseñaron que el mundo es mucho más grande de lo que yo alcanzo a entender.
+
+en: No technological advancement has changed what makes a life worth living. But perhaps the greatest opportunity of this extraordinary era is to give ourselves more room to live it.
+es: Ningún avance tecnológico ha cambiado lo que hace que la vida valga la pena. Pero quizá la mayor oportunidad de esta época extraordinaria sea darnos más espacio para vivirla.
+
+en: <em>Recordar es vivir.</em>
+es: =
+
+en: Dad and I while he visited me in DC 2020.
+es: Mi papá y yo cuando me visitó en DC en 2020.

@@ -290,3 +290,6 @@ body .sw-comment-button { justify-self: start; margin-top: 0.4rem; padding: 0.75
 body .sw-comment-button:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--fg-magenta); }
 body .sw-comment-button:disabled { opacity: 0.6; cursor: wait; transform: none; }
 body .sw-comment-message { min-height: 1.2em; color: var(--fg-teal); font-weight: 600; }
+
+/* Tall photo on the cards: crop toward the top so both faces stay in frame */
+body .blog-card img[src$="recordar-es-vivir.jpg"], body .home-post img[src$="recordar-es-vivir.jpg"] { object-position: center 20% !important; }
